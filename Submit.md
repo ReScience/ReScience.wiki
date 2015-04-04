@@ -9,4 +9,4 @@ In order to submit a new paper, you need first to:
 * Add your research (see [author guidelines](https://github.com/ReScience/ReScience/wiki/Guidelines))
 * Push this local branch to github
 * Issue a [pull request](https://help.github.com/articles/using-pull-requests/) (PR) to ReScience
-* Assign the PR to an editor from the [editorial board](https://github.com/ReScience/ReScience/wiki/Board).
+* Assign the PR to an editor from the [editorial board](https://github.com/ReScience/ReScience/wiki/Board)
