@@ -1,8 +1,8 @@
 # How to submit a paper ?
 
-In order to submit a new paper, you need first to: 
+In order to submit a new paper, you need to: 
 
-- [ ] Create a [github](https://github.com) account
+- [*] Create a [github](https://github.com) account
 - [ ] Fork the [ReScience current issue](https://github.com/rougier/ReScience) repository
 - [ ] Clone this new repository into your desktop environment
 - [ ] Create a local branch in your cloned repository
