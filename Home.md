@@ -3,3 +3,6 @@ If computer science offers a large set of tools for prototyping, writing, runnin
 ReScience is a journal that target computational research and encourage the explicit reproduction of already published research using a new and open-source implementation in order to ensure the original research is actually reproducible.To achieve such a goal, the whole editing chain is radically different from any other traditional scientific journal and ReScience lives mainly on github where each implementation is made available together with the comments, explanations, tests and documentation. Each submission takes the form of a pull request that is publicly reviewed and tested in order to guarantee any researcher can re-use it.
 
 You can think of ReScience as a certification of reproducibility.
+
+![ReScience logo](../_static/ReScience.png)
+The Editorial Board
