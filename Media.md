@@ -1,4 +1,4 @@
-If you plan to advertise the journal, here is soma materials:
+If you plan to communicate about the journal, here is some material:
 
 * Re**Science** manifesto
 * Re**Science** logo (.pdf .svg .png)
