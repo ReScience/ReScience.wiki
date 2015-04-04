@@ -1,3 +1,7 @@
-Each time a pull request has been assigned to you, you have to open a milestone with a due date one month starting from the date of submission of the PR (and not the date of actually reading the PR). If you think you cannot cope with the deadline, you have to re-assign the PR to some other editors after having agree with her.
+Each time a pull request has been assigned to you, you have to open a milestone with a due date two months starting from the date of submission of the PR (and not the date of actually reading the PR). If you think you cannot cope with the deadline, you have to re-assign the PR to some other editors after having agree with her.
 
 You'll then have to acknowledge the PR and assign one or two reviewers (depending if you intend to review the PR yourself) and alerting them in the PR (please use the @ alert syntax).
+
+During the review, reviewers are free to interact with the authors to ask for clarification or change in the code, notes and papers.
+
+The main criterion for acceptation of a PR is the actual reproduction of the research with a clear statement by the authors explaining why they think they have actually reproduced the paper (same figures, same graphics, same behavior, etc.). However, keep in mind that the clarity of the code is an important criterion. Uncommented or obfuscated code is as bad as no code at all.
