@@ -5,3 +5,4 @@ Re**Science** is a journal that target computational research and encourage the 
 You can think of Re**Science** as a certification of reproducibility.
 
 The Editorial Board
+https://github.com/ReScience/ReScience/wiki/_static/ReScience.png
