@@ -4,4 +4,3 @@
   * [Author guidelines](https://github.com/ReScience/ReScience/wiki/Guidelines)
 
 * **Archives**
-  * [Archives](https://github.com/ReScience/ReScience/wiki/Archives)
