@@ -1,2 +1,3 @@
----
-The ReScience Journal
+----
+
+The Re**Science** Journal
