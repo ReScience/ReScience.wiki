@@ -7,5 +7,5 @@ Re**Science** is a journal that target computational research and encourage the 
 You can think of Re**Science** as a certification of reproducibility.
 
 
-Bordeaux, April 3rd, 2015.
+Bordeaux, April 3rd, 2015,  
 The Editors
