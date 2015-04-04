@@ -2,6 +2,6 @@ Each time a pull request has been assigned to you, you have to open a milestone 
 
 You'll then have to acknowledge the PR and assign one or two reviewers (depending if you intend to review the PR yourself) and alerting them in the PR (please use the @ alert syntax).
 
-During the review, reviewers are free to interact with the authors to ask for clarification or change in the code, notes and papers.
+During the review, reviewers are free to interact with the authors to ask for clarification or change in the code, notes or article.
 
-The main criterion for acceptation of a PR is the actual reproduction of the research with a clear statement by the authors explaining why they think they have actually reproduced the paper (same figures, same graphics, same behavior, etc.). However, keep in mind that the clarity of the code is an important criterion. Uncommented or obfuscated code is as bad as no code at all.
+The main criterion for acceptation is the actual reproduction of the research with a clear statement by the authors explaining why they think they have actually reproduced the paper (same figures, same graphics, same behavior, etc.). However, keep in mind that the clarity of the code is an important criterion. Uncommented or obfuscated code is as bad as no code at all. A code without the accompanying article is also a criterion for rejection since we're not human compilers (well not all of us at least).
