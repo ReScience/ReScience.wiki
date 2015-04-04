@@ -4,5 +4,5 @@ ReScience is a journal that target computational research and encourage the expl
 
 You can think of ReScience as a certification of reproducibility.
 
-![ReScience logo](../_static/ReScience.png)
+![ReScience logo](_static/ReScience.png)
 The Editorial Board
