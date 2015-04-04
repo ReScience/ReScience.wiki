@@ -3,7 +3,3 @@ If computer science offers a large set of tools for prototyping, writing, runnin
 Re**Science** is a journal that target computational research and encourage the explicit reproduction of already published research using a new and open-source implementation in order to ensure the original research is actually reproducible.To achieve such a goal, the whole editing chain is radically different from any other traditional scientific journal and Re**Science** lives mainly on [github](https://github.com/ReScience/ReScience) where each implementation is made available together with the comments, explanations, tests and documentation. Each submission takes the form of a pull request that is publicly reviewed and tested in order to guarantee any researcher can re-use it.
 
 You can think of Re**Science** as a certification of reproducibility.
-
-
-Bordeaux, April 3rd, 2015,  
-The Editors
