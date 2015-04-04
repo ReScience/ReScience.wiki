@@ -1,9 +1,22 @@
-:one: Each time a pull request has been assigned to you, you have to open a milestone with a due date two months starting from the date of submission of the PR (and not the date of actually reading the PR). If you think you cannot cope with the deadline, you have to re-assign the PR to some other editors after having agree with him or her.
+1. Each time a pull request has been assigned to you, you have to open a milestone with a due
+   date two months starting from the date of submission of the PR (and not the date of actually
+   reading the PR). If you think you cannot cope with the deadline, you have to re-assign the PR
+   to some other editors after having agree with him or her.
 
-:two: You'll then have to acknowledge the PR (as a comment in the PR discussion) and assign one or two reviewers (depending if you intend to review the PR yourself) and alerting them in the PR (use the @ alert syntax).
+2. You'll then have to acknowledge the PR (as a comment in the PR discussion) and assign one
+   or two reviewers (depending if you intend to review the PR yourself) and alerting them in
+   the PR (use the @ alert syntax).
 
-:three: During the review, reviewers are free to interact with the authors to ask for clarification or change in the code, notes or article.
+3. During the review, reviewers are free to interact with the authors to ask for clarification
+   or change in the code, notes or article.
 
-:four: The main criterion for acceptation is the actual reproduction of the research with a clear statement by the authors explaining why they think they have actually reproduced the paper (same figures, same graphics, same behavior, etc.). However, keep in mind that the clarity of the code is an important criterion. Uncommented or obfuscated code is as bad as no code at all. A code without the accompanying article is also a criterion for rejection since we're not human compilers (well not all of us at least).
+4. The main criterion for acceptation is the actual reproduction of the research with a clear
+   statement by the authors explaining why they think they have actually reproduced the paper
+   (same figures, same graphics, same behavior, etc.). However, keep in mind that the clarity
+   of the code is an important criterion. Uncommented or obfuscated code is as bad as no code
+   at all. A code without the accompanying article is also a criterion for rejection since
+   we're not human compilers (well not all of us at least).
 
-:five: If both reviewers agree the paper can be accepter, the editor can merge the PR into the main ReScience repository that (corresponds to the current issue), close the milestone and update the [[current issue|Current-Issue]].
+5. If both reviewers agree the paper can be accepter, the editor can merge the PR into the main
+   ReScience repository that (corresponds to the current issue), close the milestone and update
+   the [[current issue|Current-Issue]].
