@@ -7,3 +7,5 @@
   * [Open Access License](https://github.com/ReScience/ReScience/wiki/Open-Access-License)
 
 * Archives
+
+  * [Current Issue](https://github.com/ReScience/ReScience/wiki/Current-Issue)
