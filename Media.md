@@ -7,4 +7,5 @@ If you plan to communicate about the journal, here is some material:
   * ReScience-logo.png
 
 * Re**Science** banner
-  ![](wiki/_static/ReScience.png)
+
+![](wiki/_static/ReScience.png)
