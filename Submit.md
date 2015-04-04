@@ -8,5 +8,5 @@ In order to submit a new paper, you need to:
 - [ ] Create a local branch in your cloned repository
 - [ ] Add your research directory (see [author guidelines](https://github.com/ReScience/ReScience/wiki/Guidelines))
 - [ ] Push this local branch to github
-- [ ] Issue a [pull request](https://help.github.com/articles/using-pull-requests/) (PR) to ReScience using the "Review Request" label
+- [ ] Issue a [pull request](https://help.github.com/articles/using-pull-requests/) (PR) to Re**Science** using the "Review Request" label
 - [ ] Assign the PR to an editor from the [editorial board](https://github.com/ReScience/ReScience/wiki/Board)
