@@ -1,7 +1,8 @@
 * The Re**Science** Journal
   * [Home](https://github.com/ReScience/ReScience/wiki)
   * [Submit a paper](https://github.com/ReScience/ReScience/wiki/Submit)
-  * [Author guidelines](https://github.com/ReScience/ReScience/wiki/Guidelines)
+  * [Author guidelines](https://github.com/ReScience/ReScience/wiki/AuthorGuidelines)
+  * [Editor guidelines](https://github.com/ReScience/ReScience/wiki/EditorGuidelines)
   * [Editorial Board](https://github.com/ReScience/ReScience/wiki/Board)
   * [Open Access License](https://github.com/ReScience/ReScience/wiki/Open-Access-License)
 
