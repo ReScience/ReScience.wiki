@@ -5,7 +5,6 @@ If you plan to communicate about the journal, here is some material:
   * ReScience-logo.pdf
   * ReScience-logo.svg
   * ReScience-logo.png
+
 * Re**Science** banner
-  * ReScience-banner.pdf
-  * ReScience-banner.svg
-  * ReScience-banner.png
+  ![](wiki/_static/ReScience.png)
