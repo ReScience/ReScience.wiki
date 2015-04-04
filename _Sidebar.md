@@ -5,6 +5,7 @@
   * [Author guidelines](https://github.com/ReScience/ReScience/wiki/Author-Guidelines)
   * [Editor guidelines](https://github.com/ReScience/ReScience/wiki/Editor-Guidelines)
   * [Open Access License](https://github.com/ReScience/ReScience/wiki/Open-Access-License)
+  * [Communication](https://github.com/ReScience/ReScience/wiki/Communication)
 
 * Archives
 
