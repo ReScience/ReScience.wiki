@@ -1,1 +1,1 @@
-# ReScience journal
+# ReScience Journal
