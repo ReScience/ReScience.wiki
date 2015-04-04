@@ -1,6 +1,6 @@
 Each time a pull request has been assigned to you, you have to open a milestone with a due date two months starting from the date of submission of the PR (and not the date of actually reading the PR). If you think you cannot cope with the deadline, you have to re-assign the PR to some other editors after having agree with him or her.
 
-You'll then have to acknowledge the PR (as a comment in the PR discussion) and assign one or two reviewers (depending if you intend to review the PR yourself) and alerting them in the PR (please use the @ alert syntax).
+You'll then have to acknowledge the PR (as a comment in the PR discussion) and assign one or two reviewers (depending if you intend to review the PR yourself) and alerting them in the PR (use the @ alert syntax).
 
 During the review, reviewers are free to interact with the authors to ask for clarification or change in the code, notes or article.
 
