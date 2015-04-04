@@ -5,6 +5,6 @@ The editorial board is made of people who are committed to the to the open sourc
 
 * [Nicolas P. Rougier](https://github.com/rougier)
   * Langage: Python (2/3) - C - C++
-  * Science: Computational Neurosciences - Artificial Intelligence - Computer Science
+  * Science: Computational Neurosciences - Computer Science
   * Tools & Libraries: DANA, Brian, Emergent
 
