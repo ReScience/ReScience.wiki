@@ -6,4 +6,4 @@ During the review, reviewers are free to interact with the authors to ask for cl
 
 The main criterion for acceptation is the actual reproduction of the research with a clear statement by the authors explaining why they think they have actually reproduced the paper (same figures, same graphics, same behavior, etc.). However, keep in mind that the clarity of the code is an important criterion. Uncommented or obfuscated code is as bad as no code at all. A code without the accompanying article is also a criterion for rejection since we're not human compilers (well not all of us at least).
 
-If both reviewers agree the paper can be accepter, the editor can merge the PR into the main Re**Science** repository that (corresponds to the current issue) and close the milestone.
+If both reviewers agree the paper can be accepter, the editor can merge the PR into the main ReScience repository that (corresponds to the current issue), close the milestone and update the current issue table of content.
