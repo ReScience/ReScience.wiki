@@ -8,4 +8,4 @@ If you plan to communicate about the journal, here is some material:
 
 * Re**Science** banner
 
-![](wiki/_static/ReScience.png)
+![](_static/ReScience.png)
