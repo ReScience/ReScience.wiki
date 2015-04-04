@@ -1,3 +1,1 @@
-* Home
-* What to submit
-* How to submit
+* [Home](https://github.com/ReScience/ReScience/wiki)
