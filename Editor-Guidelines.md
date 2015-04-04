@@ -17,6 +17,6 @@
    at all. A code without the accompanying article is also a criterion for rejection since
    we're not human compilers (well not all of us at least).
 
-5. If both reviewers agree the paper can be accepter, the editor can merge the PR into the main
+5. If both reviewers agree the paper can be accepted, the editor can merge the PR into the main
    ReScience repository that (corresponds to the current issue), close the milestone and update
    the [[current issue|Current-Issue]].
