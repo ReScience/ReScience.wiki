@@ -6,3 +6,5 @@ The editorial board is made of people who are committed to the open source commu
   - Domain: Computational Neurosciences - Computer Science
   - Languages: Python - C - C++
 
+---
+
