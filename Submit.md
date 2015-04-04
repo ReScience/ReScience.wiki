@@ -1,4 +1,4 @@
-# How to submit a research ?
+# How to submit a paper ?
 
 In order to submit a new paper, you need first to: 
 
