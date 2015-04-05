@@ -7,8 +7,8 @@
    reviewers (depending if you intend to review the PR yourself) and alerting them in the
    PR acknowledgment (use the @ alert syntax).
 
-3. During the review, reviewers are free to interact with the authors to ask for clarification
-   or change in the code, notes or article.
+3. During the review, reviewers are free to interact with the authors in the PR to ask for
+   clarification or change in the code, notes or article.
 
 4. The main criterion for acceptation is the actual reproduction of the research with a clear
    statement by the authors explaining why they think they have reproduced the paper
