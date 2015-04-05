@@ -10,6 +10,6 @@
 6. Push this local branch to github
 7. Issue a [pull request](https://help.github.com/articles/using-pull-requests/) (PR) to Re**Science** using the "Review Request" label
 8. Assign the PR to an editor from the [editorial board](https://github.com/ReScience/ReScience/wiki/Board)
-9. Answer questions and request made in the PR conversation page.
+9. Answer questions and requests made in the PR conversation page.
 
 ## The long version
