@@ -11,7 +11,7 @@
    or change in the code, notes or article.
 
 4. The main criterion for acceptation is the actual reproduction of the research with a clear
-   statement by the authors explaining why they think they have actually reproduced the paper
+   statement by the authors explaining why they think they have reproduced the paper
    (same figures, same graphics, same behavior, etc.). However, keep in mind that the clarity
    of the code is an important criterion. Uncommented or obfuscated code is as bad as no code
    at all. A code without the accompanying article is also a criterion for rejection since
