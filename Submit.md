@@ -3,7 +3,7 @@
 ## The short version
 
 1. Create a [github](https://github.com) account
-2. Fork the [ReScience current issue](https://github.com/ReScience/ReScience) repository
+2. [Fork](https://help.github.com/articles/fork-a-repo/) the [ReScience current issue](https://github.com/ReScience/ReScience) repository
 3. Clone this new repository into your desktop environment
 4. Create a local branch in your cloned repository
 5. Add your research directory (see [author guidelines](https://github.com/ReScience/ReScience/wiki/Guidelines))
