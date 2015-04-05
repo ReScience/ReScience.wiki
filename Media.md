@@ -5,13 +5,13 @@ If you plan to communicate about the journal, here is some material:
 
 ![](_static/ReScience-banner.png)
 
-* [ReScience-banner.png](_static/ReScience-moto.png)
-* [ReScience-banner.pdf](_static/ReScience-moto.pdf)
+* [ReScience-moto.png](_static/ReScience-moto.png)
+* [ReScience-moto.pdf](_static/ReScience-moto.pdf)
 
 ![](_static/ReScience-moto.png)
 
-* [ReScience-banner.png](_static/ReScience-logo.png)
-* [ReScience-banner.pdf](_static/ReScience-logo.pdf)
+* [ReScience-logo.png](_static/ReScience-logo.png)
+* [ReScience-logo.pdf](_static/ReScience-logo.pdf)
 
 ![](_static/ReScience-logo.png)
 
