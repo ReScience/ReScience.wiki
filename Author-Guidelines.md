@@ -21,7 +21,7 @@ Re**Science** editorial board is made of people who are committed to the open so
 
 Submitted manuscripts (PR) are first considered by a member of the editorial board, who may decide to reject the submission (mainly because it has been already reproduced and is publicly available) or assign it on to two reviewers for further review and tests. The reviewers evaluate the code and the accompanying material in continuous interaction with the authors through the PR discussion section. If both reviewers managed to run the code and obtain the same results as the ones advertised in the accompanying material, the submission is accepted. If any of the two reviewers cannot reproduce the results before the deadline, the submission is rejected and authors are encouraged to resubmit a modified version later).
 
-5. Presubmission Inquiries
+#### 5. Presubmission Inquiries
 
 When authors are unsure whether their work satisfies the basic requirements for publication in Re**Science**, we are happy to consider presubmission inquiries. The main reason for rejection is that the research has been already reproduced successfully (in Re**Science** or elsewhere).
 
