@@ -53,10 +53,10 @@
 
 8. **What can of research can I reproduce ?**
 
-   Any computational research in any domain of Science as long as their is an editor in
-   the proposed domain of science. The editorial board is slowly growing to address any
-   proposals but if you think no editor is able to edit your proposal, you can also
-   propose an external editor (who must have a github account).
+   Any computational research in any domain of Science as long as their is an editor from
+   the Editorial Board that can edit your proposal. The editorial board is slowly growing
+   to address any proposals but if you think no editor is able to edit your proposal, you
+   can also propose an external editor (who must have a github account).
 
 
 
