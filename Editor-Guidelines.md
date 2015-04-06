@@ -3,7 +3,8 @@
    the PR). If you think you cannot cope with the deadline, you have to re-assign the PR
    to some other editors after having agree with him or her.
 
-2. You have to acknowledge the PR (as a comment in the PR discussion) and assign one or two
+2. You have to acknowledge the PR (as a comment in the PR discussion). Depending on your
+   decision, you can either reject the PR (and motivate such decision) or assign one or two
    reviewers (depending if you intend to review the PR yourself) and alerting them in the
    PR acknowledgment (use the @ alert syntax).
 
