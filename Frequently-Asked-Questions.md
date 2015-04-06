@@ -28,7 +28,7 @@
    that can handle research in most domain of sciences (see for example [Scipy 2015](http://scipy2015.scipy.org)
    and [EuroScipy 2015](https://www.euroscipy.org/2015/) conferences).
    Furthermore, using the Python language might allow us to use the
-   [IPython](http://ipython-books.github.io) notebook and the upcoming [Jupyter](https://jupyter.org)
+   [IPython](http://ipython.org) notebook and the upcoming [Jupyter](https://jupyter.org)
    environments. However, you're free to submit implementation using other languages or tools if they are
    mainstream in your domain of research.
 
