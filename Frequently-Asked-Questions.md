@@ -63,8 +63,8 @@
    Each published issue of Re**Science** will get a DOI thanks to
    [Zenodo](https://zenodo.org/about) service.
 
-10. What is the preferred format for article ?
+10. What is the preferred format for the accompanying article ?
 
-    We use **exclusively** markdown language since they will allow us to easily layout the
-    aticle using [pandoc](http://johnmacfarlane.net/pandoc/).
+    We use **exclusively** markdown language since it allows to easily layout the
+    article using [pandoc](http://johnmacfarlane.net/pandoc/).
   
