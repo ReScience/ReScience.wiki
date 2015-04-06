@@ -22,3 +22,8 @@
   cannot make it run, you're encouraged to re-submit later, once all the problems have been
   solved.
 
+4. What is the preferred implementation ?
+
+   We favor Python implementation because this language offers a [scientific stack](http://www.scipy.org)
+   that can handle research in most domain of sciences (see for example [Scipy 2015](http://scipy2015.scipy.org)
+   and [EuroScipy 2015](https://www.euroscipy.org/2015/) conferences).
