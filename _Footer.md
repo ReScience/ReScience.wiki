@@ -1,1 +1,0 @@
-![](wiki/_static/ReScience-banner.png)
