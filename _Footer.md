@@ -1,0 +1,1 @@
+Copyright (c) 2015 - Re**Science** journal
