@@ -1,4 +1,4 @@
-If you plan to spread word around (conferences, universities, labs), here are some material:
+If you plan to spread the word around (conferences, universities, labs), here are some material:
 
 * [ReScience-banner.png](_static/ReScience-banner.png)
 * [ReScience-banner.pdf](_static/ReScience-banner.pdf)
