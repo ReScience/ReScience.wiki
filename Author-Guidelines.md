@@ -13,7 +13,7 @@ To be considered for publication in re**Science**, any given manuscript must sat
 * Reproducibility 
 * Rigorous methodology
 * Original source code
-* Substantial evidence for actual reproduction of the original result
+* Substantial evidence for reproduction of the original results
 
 #### 4. Overview of the Editorial Process
 
