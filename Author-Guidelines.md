@@ -1,6 +1,7 @@
 
 [1. About Re**Science**](#1.-About-Re**Science**)  
 [2. Open Access](#2.-Open-Access)  
+[7. Preparation of the pull request](#7.-Preparation-of-the-pull-request)
 
 #### 1. About Re**Science**
 
