@@ -23,5 +23,4 @@ Submitted manuscripts (PR) are first considered by a member of the editorial boa
 
 #### 5. Presubmission Inquiries
 
-When authors are unsure whether their work satisfies the basic requirements for publication in Re**Science**, we are happy to consider presubmission inquiries. The main reason for rejection is that the research has been already reproduced successfully (in Re**Science** or elsewhere).
-
+When authors are unsure whether their work satisfies the basic requirements for publication in Re**Science**, we are happy to consider presubmission inquiries. The main reason for rejection is that the research has been already reproduced successfully (in Re**Science** or elsewhere). To do so, authors have to open an issue with the "Presubmission inquiry" tag and gives the full reference (with a link to the pdf) to the work they're interested in reproducing.
