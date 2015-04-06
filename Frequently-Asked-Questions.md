@@ -65,6 +65,6 @@
 
 10. What is the preferred format for the accompanying article ?
 
-    We use **exclusively** markdown language since it allows to easily layout the
-    article using [pandoc](http://johnmacfarlane.net/pandoc/).
+    We use **exclusively** markdown language because the article will be later
+    layouted using [pandoc](http://johnmacfarlane.net/pandoc/).
   
