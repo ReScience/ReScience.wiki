@@ -25,6 +25,9 @@ To be considered for publication in re**Science**, any given submissions must sa
 * Original source code
 * Substantial evidence for reproduction of the original results
 
+Furthermore, you cannot submit the reproduction of your own research (because you should have made it reproducible in the first place) nor the research of your close collaborators. We believe such restriction will favor the cross-fertilization of research and the spread of knowledge.
+
+
 #### 4. Overview of the Editorial Process
 
 Re**Science** editorial board is made of people who are committed to the open source community and are both experienced developper and strongly familiar with the github ecosystem. Each editorial board member is specialised in a specific domain of Science and is proficient in several programming language and/or environment. Our aim is to provide all authors with an efficient, constructive and public editorial process.
