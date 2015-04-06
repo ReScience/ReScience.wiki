@@ -17,7 +17,7 @@
 
   Yes and no. It depends on the reason your submission was rejected. If the original research
   you've reproduced was already reproducible in the first place or if it has been already
-  reproduced in Re*Science**,  it is unlikely we'll reconsider it, even if you think your
+  reproduced in Re**Science**,  it is unlikely we'll reconsider it, even if you think your
   implementation is better. However, if your submission has ben rejected because reviewers
   cannot make it run, you're encouraged to re-submit later, once all the problems have been
   solved.
