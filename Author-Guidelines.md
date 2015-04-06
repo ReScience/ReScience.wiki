@@ -11,11 +11,9 @@ Re**Science** applies the Creative Commons Attribution (CC BY) license to all wo
 To be considered for publication in re**Science**, any given manuscript must satisfy the following criteria:
 
 * Reproducibility 
-* High importance to researchers in the field
-* Rigorous methodology & commented
-* Clear commented code
-* Substantial evidence for actual its conclusion
-
+* Rigorous methodology
+* Original source code
+* Substantial evidence for actual reproduction of the original result
 
 #### 4. Overview of the Editorial Process
 
