@@ -1,1 +1,18 @@
-To be written
+
+### 1. About Re**Science**
+
+Re**Science** is a peer-reviewed journal that target computational research and encourage the explicit reproduction of already published research promoting new and open-source implementations in order to ensure the original research is reproducible. To achieve such a goal, the whole editing chain is radically different from any other traditional scientific journal. Re**Science** lives on github where each new implementation is made available together with the comments, explanations and tests. Each submission takes the form of a pull request that is publicly reviewed and tested in order to guarantee any researcher can re-use it. If you ever reproduced computational result from the literature in your research, Re**Science** is the perfect place to publish this new implementation.
+
+### 2. Open Access
+
+Re**Science** applies the Creative Commons Attribution (CC BY) license to all works we publish. Under the CC BY license, authors retain ownership of the copyright for their article, but authors allow anyone to download, reuse, reprint, modify, distribute, and/or copy articles in Re**Science** journal, so long as the original authors and source are cited. No permission is required from the authors or the publishers.
+
+### 3. Criteria for Publication
+
+To be considered for publication in re**Science**, any given manuscript must satisfy the following criteria:
+
+* Reproducibility
+* High importance to researchers in the field
+* Significant biological and/or methodological insight
+* Rigorous methodology
+* Substantial evidence for its conclusions
