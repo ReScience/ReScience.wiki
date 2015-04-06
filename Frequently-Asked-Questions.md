@@ -26,8 +26,11 @@
 
    We favor Python implementation because this language offers a [scientific stack](http://www.scipy.org)
    that can handle research in most domain of sciences (see for example [Scipy 2015](http://scipy2015.scipy.org)
-   and [EuroScipy 2015](https://www.euroscipy.org/2015/) conferences). However, you're free to submit 
-   implementation using other languages or tools if they are mainstream in your domain of research.
+   and [EuroScipy 2015](https://www.euroscipy.org/2015/) conferences).
+   Furthermore, using the Python language might allow us (in the future) to use the
+   [IPython](http://ipython-books.github.io) notebook and the upcoming [Jupyter](https://jupyter.org)
+   environments. However, you're free to submit implementation using other languages or tools if they are
+   mainstream in your domain of research.
 
 5. **Are there any publication fees ?**
 
@@ -47,6 +50,5 @@
    presented in a qualitative or quantitative way and you'll to adapt your implementation
    to clearly state why you think your implementation is a faithful reproduction of the
    original paper.
-
 
 
