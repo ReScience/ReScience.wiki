@@ -1,5 +1,8 @@
-[1. About Re**Science**](#1-about-rescience)
-[2. Open Access]        (#2-open-access)
+[1. About Re**Science**]              (#1-about-rescience)  
+[2. Open Access]                      (#2-open-access)  
+[3. Criteria for Publication]         (#3-criteria-for-publication)  
+[4. Overview of the Editorial Process](#4-overview-of-the-editorial-process)  
+
 
 #### 1. About Re**Science**
 
