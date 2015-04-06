@@ -2,9 +2,9 @@
 [2. Open Access]                       (#2-open-access)  
 [3. Criteria for Publication]          (#3-criteria-for-publication)  
 [4. Overview of the Editorial Process] (#4-overview-of-the-editorial-process)  
-[5. Presubmission Inquiries]           (#5-presubmission-inquiries)
-[6. Preparation of the material]       (#6-preparation-of-the-material)
-[7. Preparation of the pull request]   (#7-preparation-of-the-pull-request)
+[5. Presubmission Inquiries]           (#5-presubmission-inquiries)  
+[6. Preparation of the material]       (#6-preparation-of-the-material)  
+[7. Preparation of the pull request]   (#7-preparation-of-the-pull-request)  
 
 ----
 
