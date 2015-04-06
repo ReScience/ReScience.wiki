@@ -7,5 +7,4 @@ The editorial board is made of people who are committed to the open source commu
 
 ---
 
-If you're interested in joining the editorial board, you can fill an issue with a "Board membership" request.
- 
+If you're interested in joining the editorial board an feel qualified to do so, you can fill an issue with a "Board membership" request with links to your github account and homepage.
