@@ -29,4 +29,6 @@
    and [EuroScipy 2015](https://www.euroscipy.org/2015/) conferences). However, you're free to submit 
    implementation using other languages or tools that are common in your domain of research.
 
+5. **Are there any publication fees ?**
 
+   No.
