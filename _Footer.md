@@ -1,1 +1,1 @@
-![](wiki/_static/ReScience-Banner.png)
+![](_static/ReScience-Banner.png)
