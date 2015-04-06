@@ -5,7 +5,7 @@
    allows anyone to re-run and understand the code without any barriers. Proprietary
    software constitutes such a barrier because of their price and their closed nature.
 
-2. **Can I submit the reproduction of my own research ?**
+#. **Can I submit the reproduction of my own research ?**
 
    No because you should have made some efforts in the first place to ensure your research
    was actually reproducible. But more importantly, we aim at the cross-fertilization of
@@ -13,7 +13,7 @@
    collaboration or gives rise to new ideas once you fully understand the research.
    Note that this restriction also applies to the work of your close collaborators.
    
-3. **If my submission is rejected, can I resubmit it ?**
+#. **If my submission is rejected, can I resubmit it ?**
 
   Yes and no. It depends on the reason your submission was rejected. If the original research
   you've reproduced was already reproducible in the first place or if it has been already
@@ -22,24 +22,24 @@
   cannot make it run, you're encouraged to re-submit later, once all the problems that have
   been identified have been solved.
 
-4. **What is the preferred implementation ?**
+#. **What is the preferred implementation ?**
 
    We favor Python implementation because this language offers a [scientific stack](http://www.scipy.org)
    that can handle research in most domain of sciences (see for example [Scipy 2015](http://scipy2015.scipy.org)
    and [EuroScipy 2015](https://www.euroscipy.org/2015/) conferences). However, you're free to submit 
    implementation using other languages or tools if they are mainstream in your domain of research.
 
-5. **Are there any publication fees ?**
+#. **Are there any publication fees ?**
 
    No. Re**Science** promotes open access and relies on the benevolent work of editors and reviewers.
 
-6. **I'm a student, can I submit ?**
+#. **I'm a student, can I submit ?**
 
    Yes ! Students are strongly encouraged to submit their work. Even if Re**Science**
    publishing model is a bit different from other academic journals, this will give
    you a first experience at peer-reviewed publishing where you have to use a rigorous
    approach and address reviewers' comments. Furthermore, such contribution can be a plus
-  in your CV.
+   in your CV.
 
 
 
