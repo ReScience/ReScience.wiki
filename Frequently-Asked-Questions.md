@@ -38,7 +38,8 @@
    Yes ! Students are strongly encouraged to submit their work. Even if Re**Science**
    publishing model is a bit different from other academic journals, this will give
    you a first experience at peer-reviewed publishing where you have to use a rigorous
-   approach and address reviewers' comments.
+   approach and address reviewers' comments. Furthermore, such contribution can be a plus
+  in your CV.
 
 
 
