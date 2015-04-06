@@ -33,11 +33,12 @@
 
    No. Re**Science** promotes open access and relies on the benevolent work of editors and reviewers.
 
-6. I'm a student, can I submit ?
+6. **I'm a student, can I submit ?**
 
-   **Yes!** Students are strongly encouraged to submit their work. This will give you a first experience
-   at peer-reviewed publishing even though the publishing model is a bit different from other scientific
-   journals.
+   Yes ! Students are strongly encouraged to submit their work, even it has been assigned to you by
+   your teacher or supervisor. Even if Re**Science** publishing model is a bit different from other
+   academic journals, this will give you a first experience at peer-reviewed publishing where you
+   have to use a rigorous approach and address reviewers' comments.
 
 
 
