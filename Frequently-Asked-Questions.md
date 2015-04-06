@@ -8,9 +8,11 @@
 2. **Can I submit the reproduction of my own research ?**
 
    No because you should have made some efforts in the first place to ensure your research
-   is reproducible. But more importantly, we aim at the cross-fertilization of research and
-   trying to reproduce the work of your peer might pave the way for a future collaboration
-   or givesrise to new ideas once you fully understand the research.
+   was actually reproducible. But more importantly, we aim at the cross-fertilization of
+   research and trying to reproduce the work of your peer might pave the way for a future
+   collaboration or gives rise to new ideas once you fully understand the research.
+
+   Note that this restriction also applies to the work of your close collaborator.
    
 3. **If my submission is rejected, can I resubmit it ?**
 
