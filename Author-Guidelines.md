@@ -16,3 +16,10 @@ To be considered for publication in re**Science**, any given manuscript must sat
 * Rigorous methodology & commented
 * Clear commented code
 * Substantial evidence for actual its conclusion
+
+
+#### 4. Overview of the Editorial Process
+
+Our aim is to provide all authors with an efficient, constructive and public editorial process. To achieve its required level of quality, Re**Science** editorial board is made of people who are committed to the open source community and are both experienced developper and strongly familiar with the github ecosystem. Each editorial board member is specialised in a specific domain of Science and is proficient in several programming language and/or environment.
+
+Submitted manuscripts (PR) are first considered by one of the editor, who may decide to reject the paper or assign it on to two reviewers for further review and tests. The reviewers evaluate the code and the accompanying material in continuous interaction with the authors through the PR discussion section. If both reviewers managed to run the code and obtain the same results as the ones advertised in the accompanying material, the submission is accepted.
