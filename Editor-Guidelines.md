@@ -5,8 +5,8 @@
 
 2. You have to acknowledge the PR (as a comment in the PR discussion). Depending on your
    decision, you can either **reject** the PR (and motivate such decision) or **accept** it
-   and assign one or two reviewers (depending if you intend to review the PR yourself) and
-   alerting them in the PR acknowledgment (use the @ alert syntax).
+   and assign one or two reviewers (depending if you intend to review the PR yourself or not)
+   and alerting reviewers in the PR acknowledgment (use the @ alert syntax).
 
 3. During the review, reviewers are free to interact with the authors in the PR to ask for
    clarification or change in the code, notes or article.
