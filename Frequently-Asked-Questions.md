@@ -41,7 +41,7 @@
    approach and address reviewers' comments. Furthermore, such contribution can be a plus
    in your CV.
 
-7. How do I know if my implementation is successful ?
+7. **How do I know if my implementation is successful ?**
 
    This depends mainly on the original paper introducing the research. Results might be
    presented in a qualitative or quantitative way and you'll to adapt your implementation
