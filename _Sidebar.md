@@ -6,7 +6,7 @@
   * [Editor guidelines](https://github.com/ReScience/ReScience/wiki/Editor-Guidelines)
   * [Reviewer guidelines](https://github.com/ReScience/ReScience/wiki/Reviewer-Guidelines)
   * [Open Access License](https://github.com/ReScience/ReScience/wiki/Open-Access-License)
-  * [Media & press](https://github.com/ReScience/ReScience/wiki/Media)
+  * [Spread the word](https://github.com/ReScience/ReScience/wiki/Spread-the-word)
   * [FAQ](https://github.com/ReScience/ReScience/wiki/Frequently-Asked-Questions)
 
 * Archives
