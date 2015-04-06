@@ -58,8 +58,8 @@
    to address any proposals but if you think no editor is able to edit your proposal, you
    can also propose an external editor (who must have a github account).
 
-
-
-
-
+9. **Do Re**Science** has a DOI (Digital Object Identifier) ?**
+   
+   Each published issue of Re**Science** will get a DOI thanks to
+   [Zenodo](https://zenodo.org/about) service.
 
