@@ -1,5 +1,6 @@
 
 [1. About Re**Science**](#1.-About-Re**Science**)
+[2. Open Access](#2.-Open-Access)
 
 #### 1. About Re**Science**
 
