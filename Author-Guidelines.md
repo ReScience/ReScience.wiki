@@ -8,7 +8,7 @@ Re**Science** applies the Creative Commons Attribution (CC BY) license to all wo
 
 #### 3. Criteria for Publication
 
-To be considered for publication in re**Science**, any given manuscript must satisfy the following criteria:
+To be considered for publication in re**Science**, any given submissions must satisfy the following criteria:
 
 * Reproducibility 
 * Rigorous methodology
