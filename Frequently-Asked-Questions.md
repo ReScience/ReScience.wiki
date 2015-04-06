@@ -11,7 +11,7 @@
    was actually reproducible. But more importantly, we aim at the cross-fertilization of
    research and trying to reproduce the work of your peer might pave the way for a future
    collaboration or gives rise to new ideas once you fully understand the research.
-   **Note**: this restriction also applies to the work of your close collaborator.
+   Note that this restriction also applies to the work of your close collaborator.
    
 3. **If my submission is rejected, can I resubmit it ?**
 
