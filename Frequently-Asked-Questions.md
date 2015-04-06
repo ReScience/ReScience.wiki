@@ -31,4 +31,4 @@
 
 5. **Are there any publication fees ?**
 
-   No.
+   No. Re**Science** promotes open access and relies on the benevolent work of editors and reviewers.
