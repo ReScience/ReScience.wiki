@@ -11,4 +11,4 @@
 
 * Archives
 
-  * [Current Issue](https://github.com/ReScience/ReScience/wiki/Current-Issue)
+  * [Current Issue, vol 1, num 1](https://github.com/ReScience/ReScience/wiki/Current-Issue)
