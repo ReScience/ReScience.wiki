@@ -5,7 +5,7 @@
    allows anyone to re-run and understand the code without any barriers. Proprietary
    software constitutes such a barrier because of their price and their closed nature.
 
-2. **Can I submit the reproduction of my own research ?**
+1. **Can I submit the reproduction of my own research ?**
 
    No because you should have made some efforts in the first place to ensure your research
    was actually reproducible. But more importantly, we aim at the cross-fertilization of
@@ -14,7 +14,7 @@
    Note that this restriction also applies to the work of your closest collaborators
    (supervisor, students, lab member, etc.)
    
-3. **If my submission is rejected, can I resubmit it ?**
+1. **If my submission is rejected, can I resubmit it ?**
 
   Yes and no. It depends on the reason your submission was rejected. If the original research
   you've reproduced was already reproducible in the first place or if it has been already
