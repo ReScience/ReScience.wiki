@@ -9,7 +9,7 @@
     :two: *A computational model of action selection in the basal ganglia II: Analysis and simulation of behaviour*,
     Gurney, K. N., Prescott, T. J. & Redgrave, P., Biological Cybernetics 84: 411-423, 2001.
 
-**2.** [A contracting basal ganglia model for action selection]()
+**2**. [A contracting basal ganglia model for action selection]()
        Nicolas P. Rougier, Re**Science** volume 1, issue 1, 2015.
 
   **Reproduction of**
