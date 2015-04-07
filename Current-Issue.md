@@ -7,7 +7,8 @@
     :one: *A computational model of action selection in the basal ganglia I: A new functional anatomy*,
     Gurney, K. N., Prescott, T. J. & Redgrave, P., Biological Cybernetics 84: 401-410, 2001.
     :two: *A computational model of action selection in the basal ganglia II: Analysis and simulation of behaviour*,
-    Gurney, K. N., Prescott, T. J. & Redgrave, P., Biological Cybernetics 84: 411-423, 2001.  
+    Gurney, K. N., Prescott, T. J. & Redgrave, P., Biological Cybernetics 84: 411-423, 2001.
+
   **Keywords**: Neuroscience, python
 
 2. [A contracting basal ganglia model for action selection]()
@@ -16,5 +17,6 @@
   **Reproduction of**
     *Where neuroscience and dynamic system theory meet autonomous robotics: a contracting
     basal ganglia model for action selection*, Girard B, Tabareau N, Pham QC, Berthoz A, Slotine JJ,
-    Neural Networks, 21:628-41, 2008.  
+    Neural Networks, 21:628-41, 2008.
+
   **Keywords**: Neuroscience, python
