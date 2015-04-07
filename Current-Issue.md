@@ -1,4 +1,4 @@
-### Volume 1
+### Volume 1, issue 1
 
 1. [A computational model of action selection in the basal ganglia]()
    Nicolas P. Rougier, Re**Science** volume 1, issue 1, 2015.
