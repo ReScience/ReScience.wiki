@@ -12,7 +12,7 @@
    research and trying to reproduce the work of your peer might pave the way for a future
    collaboration or gives rise to new ideas once you fully understand the research.
    Note that this restriction also applies to the work of your closest collaborators
-   (supervisor, students, lab member, etc.)
+   (supervisor, students, lab members, etc.)
    
 1. **If my submission is rejected, can I resubmit it ?**
 
