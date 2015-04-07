@@ -23,7 +23,16 @@
   cannot make it run, you're encouraged to re-submit later, once all the problems that have
   been identified have been solved.
 
-4. **What is the preferred implementation ?**
+1. **What if I do not manage to reproduce a research ?**
+
+   From time to time, it may happen a given research is not reproducible at all and thus,
+   you just cannot reproduce it. However, to declare a research non-reproducible, we need
+   to take extra precaution. Reviewer will carefully read your submission and will
+   challenge everyone (including original authors) to try to spot errors in your
+   implementation using the issue tracking tools. If no errors have been found, your work
+   will be accepted and the original research will be declared non-reproducible.
+
+1. **What is the preferred implementation ?**
 
    We favor Python implementation because this language offers a [scientific stack](http://www.scipy.org)
    that can handle research in most domain of sciences (see for example [Scipy 2015](http://scipy2015.scipy.org)
@@ -33,11 +42,11 @@
    environments. However, you're free to submit implementation using other languages or tools if they are
    mainstream in your domain of research.
 
-5. **Are there any publication fees ?**
+1. **Are there any publication fees ?**
 
    No. Re**Science** promotes open access and relies on the benevolent work of editors and reviewers.
 
-6. **I'm a student, can I submit ?**
+1. **I'm a student, can I submit ?**
 
    Yes ! Students are strongly encouraged to submit their work. Even if Re**Science**
    publishing model is a bit different from other academic journals, this will give
@@ -45,26 +54,26 @@
    approach and address reviewers' comments. Furthermore, such contribution can be a plus
    in your CV.
 
-7. **How do I know if my implementation is successful ?**
+1. **How do I know if my implementation is successful ?**
 
    This depends mainly on the original paper introducing the research. Results might be
    presented in a qualitative or quantitative way and you'll to adapt your implementation
    to clearly state why you think your implementation is a faithful reproduction of the
    original paper.
 
-8. **What kind of research can I reproduce ?**
+1. **What kind of research can I reproduce ?**
 
    Any computational research in any domain of Science as long as their is an editor from
    the [[Editorial Board|Editorial-Board]] that can edit your proposal. The editorial board is slowly growing
    to address any proposals but if you think no editor is able to edit your proposal, you
    can also propose an external editor (who must have a github account).
 
-9. **Do ReScience has a DOI (Digital Object Identifier) ?**
+1. **Do ReScience has a DOI (Digital Object Identifier) ?**
    
    Each published issue of Re**Science** will get a DOI thanks to
    [Zenodo](https://zenodo.org/about) service.
 
-10. **What is the preferred format for the accompanying article ?**
+1. **What is the preferred format for the accompanying article ?**
 
     We use **exclusively** markdown language because the article will be later
     layouted using [pandoc](http://johnmacfarlane.net/pandoc/).
