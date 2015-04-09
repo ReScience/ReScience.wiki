@@ -6,7 +6,7 @@
   **Reproduction of**
     **①**. *A computational model of action selection in the basal ganglia I: A new functional anatomy*,
     Gurney, K. N., Prescott, T. J. & Redgrave, P., Biological Cybernetics 84: 401-410, 2001.
-    **②**. *A computational model of action selection in the basal ganglia II: Analysis and simulation of behaviour*, Gurney, K. N., Prescott, T. J. & Redgrave, P., Biological Cybernetics 84: 411-423, 2001.
+    ❷ *A computational model of action selection in the basal ganglia II: Analysis and simulation of behaviour*, Gurney, K. N., Prescott, T. J. & Redgrave, P., Biological Cybernetics 84: 411-423, 2001.
 
   **Keywords**: Neuroscience, Python
 
