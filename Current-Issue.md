@@ -1,7 +1,7 @@
 ### Volume 1, issue 1
 
 1. [(Re) A computational model of action selection in the basal ganglia]()  
-   Nicolas P. Rougier, Re**Science** volume 1, issue 1, 2015. :white_check_mark: 
+   Nicolas P. Rougier, Re**Science** volume 1, issue 1, 2015.
   
   **Reproduction of**
     *A computational model of action selection in the basal ganglia I: A new functional anatomy*,
@@ -11,7 +11,7 @@
   **Keywords**: Neuroscience, Python
 
 2. [(Re) A contracting basal ganglia model for action selection]()  
-   Nicolas P. Rougier, Re**Science** volume 1, issue 1, 2015. :white_check_mark: 
+   Nicolas P. Rougier, Re**Science** volume 1, issue 1, 2015.
 
   **Reproduction of**
     *Where neuroscience and dynamic system theory meet autonomous robotics: a contracting
