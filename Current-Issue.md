@@ -10,7 +10,7 @@
 
   **Keywords**: Neuroscience, Python
 
-2. [(Re) A contracting basal ganglia model for action selection]()  
+2. [[Re] A contracting basal ganglia model for action selection]()  
    Nicolas P. Rougier, Re**Science** volume 1, issue 1, 2015.
 
   **Reproduction of**
