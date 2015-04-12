@@ -1,3 +1,5 @@
+The goal of the editor is to manage a submission from end to end, from the initial acknowledgment of a pull request to the final merge, ensuring the pull request meets journal quality standards.
+
 1. Each time a pull request has been assigned to you, you have to open a milestone with a due
    date two months starting from the date of submission of the PR (and not the reading date of
    the PR). If you think you cannot cope with the deadline, you have to re-assign the PR
