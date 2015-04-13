@@ -40,4 +40,11 @@ When authors are unsure whether their work satisfies the basic requirements for 
 
 #### Preparation of the material
 
+A submission is made of:
+
+* A `readme.md` file that will be displayed alongside when a reader enter your submission directory
+* A `article.md` file that explains the technical details of the reproduction and introduce the evidence for the reproduction of the original results
+* A `code` directory
+
+
 #### Preparation of the pull request
