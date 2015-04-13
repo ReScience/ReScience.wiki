@@ -4,7 +4,6 @@
 [Overview of the Editorial Process] (#overview-of-the-editorial-process)  
 [Presubmission Inquiries]           (#presubmission-inquiries)  
 [Preparation of the material]       (#preparation-of-the-material)  
-[Preparation of the pull request]   (#preparation-of-the-pull-request)  
 
 ----
 
@@ -45,6 +44,3 @@ A submission is made of:
 * A `readme.md` file that will be displayed when a reader enter your submission directory (once published)
 * A `article.md` file that explains introduces the original paper, the technical details of the reproduction and  the evidence for the reproduction of the original results.
 * A `code` directory that contains the **commented** code for the reproduction.
-
-
-#### Preparation of the pull request
