@@ -8,6 +8,4 @@ Re**Science** is a peer-reviewed journal that target computational research and 
 
 ---
 
-If you have any question, you can join the [Re**Science** chat forum](https://gitter.im/ReScience/ReScience?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-
-[![Join the chat at https://gitter.im/ReScience/ReScience](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/ReScience/ReScience?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+If you have any question, you can join the Re**Science** [chat forum](https://gitter.im/ReScience/ReScience?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
