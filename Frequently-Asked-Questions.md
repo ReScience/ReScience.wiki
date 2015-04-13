@@ -1,3 +1,6 @@
+If your is no answered, you can join the Re**Science** [chat forum](https://gitter.im/ReScience/ReScience?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge) and ask your question.
+
+---
 
 1. **Can I submit a paper using proprietary tools such as Matlab ?**
 
