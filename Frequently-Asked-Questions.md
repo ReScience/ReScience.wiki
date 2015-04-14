@@ -28,12 +28,11 @@ If your question is no answered below, you can join the Re**Science** [chat foru
 
 1. **What if I do not manage to reproduce a research ?**
 
-   From time to time, it may happen a given research is not reproducible at all and thus,
-   you just cannot reproduce it. However, to declare a research non-reproducible, we need
-   to take extra precaution. Reviewer will carefully read your submission and will
-   challenge everyone (including original authors) to try to spot errors in your
-   implementation using the issue tracking tools. If no errors have been found, your work
-   will be accepted and the original research will be declared non-reproducible.
+   From time to time, a given research may not be reproducible at all. To declare a research
+   non-reproducible, we need to take extra precaution. Reviewer will carefully read your
+   submission and will challenge everyone (including original authors) to try to spot
+   errors in your implementation using the issue tracking tools. If no errors have been
+   found, your work will be accepted and the original research will be declared non-reproducible.
 
 1. **What is the preferred implementation ?**
 
