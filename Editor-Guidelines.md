@@ -1,5 +1,7 @@
 The goal of a scientific editor is to manage a submission from end to end, from the initial acknowledgment request to the final merge of a pull request. As an editor, your goal is really to help authors improve their submission in  order to meet the journal quality standards and to ensure anyone can re-use the published code.
 
+The current procedure is:
+
 1. Each time a pull request has been assigned to you, you have to open a milestone with a due
    date two months starting from the date of submission of the PR (and not the reading date of
    the PR). If you think you cannot cope with the deadline, you have to re-assign the PR
