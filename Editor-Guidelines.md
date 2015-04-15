@@ -8,7 +8,7 @@ The current procedure is:
    to some other editors after having agree with him or her.
 
 2. You have to acknowledge the PR (as a comment in the PR discussion). Depending on your
-   decision, you can either **reject** the PR (and motivate such decision) or **accept** it
+   decision, you can either **reject** and close the PR (and motivate such decision) or **accept** it
    and assign one or two reviewers (depending if you intend to review the PR yourself or not)
    and alerting reviewers in the PR acknowledgment (use the @ alert syntax).
 
