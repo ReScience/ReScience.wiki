@@ -2,10 +2,12 @@ The editorial board is made of people who are committed to the open source commu
 
 ### Editors
 
+* [Konrad Hinsen](https://github.com/khinsen)
+  
 * [Nicolas P. Rougier](https://github.com/rougier)  
   Computational Neuroscience - Computer Science - Python - C - C++
 
-* [Konrad Hinsen](https://github.com/khinsen)
+### Associate Editors
   
 ---
 
