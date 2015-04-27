@@ -3,7 +3,7 @@ The editorial board is made of people who are committed to the open source commu
 ### Editors
 
 * [Nicolas P. Rougier](https://github.com/rougier)  
-    → Computational Neuroscience - Computer Science - Python - C - C++
+  Computational Neuroscience - Computer Science - Python - C - C++
 
 ### Associated Editors
 ---
