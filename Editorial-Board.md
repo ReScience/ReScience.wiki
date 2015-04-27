@@ -1,6 +1,6 @@
 The editorial board is made of people who are committed to the open source community and are both experienced developper and strongly familiar with the github ecosystem. Each editorial board member is specialised in a specific domain of Science and is proficient in several programming language and/or environment. However, we favor the Python language since it offers a powerful [scientific stack](http://www.scipy.org) that has been proved many times to be efficient in several domains of Science.
 
-### Editor
+### Editors
 
 * [Nicolas P. Rougier](https://github.com/rougier)  
     → Computational Neuroscience - Computer Science - Python - C - C++
