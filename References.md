@@ -1,4 +1,4 @@
-Here is a partial list on the problem of reproducibility in computational science:
+Here is a very limited list of publication on the problem of reproducibility in computational science that motivated the creation of Re**Science**:
 
 * [Computational science: shifting the focus from tools to models](http://f1000research.com/articles/3-101/v2)  
   K. Hinsen, F1000Research, 2014. 
