@@ -8,3 +8,6 @@ Here is a very limited list of publication on the problem of reproducibility in 
 
 * [A long journey into reproducible computational neuroscience](http://journal.frontiersin.org/article/10.3389/fncom.2015.00030/full)  
   M. Topalidou, A. Leblois, T. Boraud and N.P. Rougier, Frontiers in Computational Neuroscience, 2015.  
+
+* [Learning from the Past: Approaches for Reproducibility in Computational Neuroscience](http://link.springer.com/chapter/10.1007%2F978-1-4614-1424-7_4)
+  S.M. Crook, A.P. Davison, H.E. Plesser, 20 Years of Computational Neuroscience, 2013.
