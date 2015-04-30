@@ -10,4 +10,4 @@ Here is a very limited list of publication on the problem of reproducibility in 
   **K. Hinsen**, F1000Research, 2014. 
 
 * [Learning from the Past: Approaches for Reproducibility in Computational Neuroscience](http://link.springer.com/chapter/10.1007%2F978-1-4614-1424-7_4)
-  S.M. Crook, A.P. Davison, H.E. Plesser, 20 Years of Computational Neuroscience, 2013.
+  S.M. Crook, A.P. Davison, H.E. Plesser, 20 Years of Computational Neuroscience, 2013. (please contact [Sharon Crook](http://math.la.asu.edu/~crook) to request a copy)
