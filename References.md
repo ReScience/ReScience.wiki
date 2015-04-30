@@ -1,6 +1,8 @@
-
-* **A long journey into reproducible computational neuroscience**  
-  M. Topalidou, A. Leblois, T. Boraud and N.P. Rougier, Frontiers in Computational Neuroscience, 2015.
+* **Computational science: shifting the focus from tools to models**  
+  K. Hinsen, F1000Research, 2014.
 
 * **Writing Software Specifications**  
   K. Hinsen, Computing in Science and Engineering, 2015.
+
+* **A long journey into reproducible computational neuroscience**  
+  M. Topalidou, A. Leblois, T. Boraud and N.P. Rougier, Frontiers in Computational Neuroscience, 2015.
