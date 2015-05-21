@@ -4,6 +4,8 @@
 
 2. [Fork](https://help.github.com/articles/fork-a-repo/) the [ReScience submission](https://github.com/ReScience/ReScience-submission) repository
 
+![](https://help.github.com/assets/images/help/repository/fork_button.jpg)
+
 3. Clone this new repository into your desktop environment
 
    ```
