@@ -39,7 +39,7 @@ When authors are unsure whether their work satisfies the basic requirements for 
 
 #### Preparation of the material
 
-A submission is made of:
+The structure of a submission is:
 
 ```
 + README.md
