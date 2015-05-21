@@ -62,6 +62,9 @@ The structure of a submission is:
 ```
 
 
-* A `readme.md` file that will be displayed when a reader enter your submission directory (once published)
-* A `article.md` file that introduces the original paper, explains the technical details of the reproduction and  gives the evidence for the reproduction of the original results.
+* A top `README.md` file that will be displayed when a reader enter your submission directory (once published)
+* An `article.md` file that introduces the original paper, explains the technical details of the reproduction and  gives the evidence for the reproduction of the original results.
 * A `code` directory that contains the **commented** code for the reproduction.
+* A `data` directory that contains any data necessary to run the code.
+* A `notebook` directory that may contain notebooks if relevant.
+
