@@ -65,7 +65,7 @@ If your question is no answered below, you can join the Re**Science** [chat foru
 
 1. **What kind of research can I reproduce ?**
 
-   Any computational research in any domain of Science as long as their is an editor from
+   Any computational research in any domain of Science as long as there is an editor from
    the [[Editorial Board|Editorial-Board]] that can edit your proposal. The editorial board is slowly growing
    to address any proposals but if you think no editor is able to edit your proposal, you
    can also propose an external editor (who must have a github account).
