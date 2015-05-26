@@ -1,4 +1,4 @@
-## How to submit an article ?
+### How to submit an article ?
 
 1. Create a [github](https://github.com) account
 
@@ -43,7 +43,7 @@
 8. Answer questions and requests made in the PR conversation page.
 
 
-## How to submit several articles ?
+### How to submit several articles ?
 
 If you intend to submit several articles, you'll need to create a dedicated
 branch for each submission in your forked repository. The procedure is almost the same as the one described above but as soon as you've cloned the repository on your desktop, you'll have to create a local branch to work on your submission
