@@ -24,7 +24,19 @@
    $ git push
    ```
 
-7. Issue a [pull request](https://help.github.com/articles/using-pull-requests/) (PR) to Re**Science** using the "Review Request" label
+7. Issue a [pull request](https://help.github.com/articles/using-pull-requests/) (PR) to Re**Science** using the with the following text and add the "Review Request" label:
+
+```
+**AUTHOR**
+
+Dear @ReScience/editors,
+
+I request a review for the reproduction of the following paper:
+
+* References of the paper holding results you're replicating
+
+I believed the original results have been faithfully reproduced as explained in the accompanying article.
+```
 
 8. Assign the PR to an editor from the [editorial board](https://github.com/ReScience/ReScience/wiki/Board)
 
