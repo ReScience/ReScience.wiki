@@ -4,7 +4,7 @@
 
 2. [Fork](https://help.github.com/articles/fork-a-repo/) the [ReScience submission](https://github.com/ReScience/ReScience-submission) repository
 
-![](https://help.github.com/assets/images/help/repository/fork_button.jpg)
+  ![](https://help.github.com/assets/images/help/repository/fork_button.jpg)
 
 3. Clone this new repository into your desktop environment
 
@@ -26,17 +26,17 @@
 
 6. Issue a [pull request](https://help.github.com/articles/using-pull-requests/) (PR) to Re**Science** using the with the following text and add the "Review Request" label:
 
-```
-**AUTHOR**
+  ```
+  **AUTHOR**
 
-Dear @ReScience/editors,
+  Dear @ReScience/editors,
 
-I request a review for the reproduction of the following paper:
+  I request a review for the reproduction of the following paper:
 
-* References of the paper holding results you're replicating
+  * References of the paper holding results you're replicating
 
-I believed the original results have been faithfully reproduced as explained in the accompanying article.
-```
+  I believed the original results have been faithfully reproduced as explained in the accompanying article.
+  ```
 
 7. Assign the PR to an editor from the [editorial board](https://github.com/ReScience/ReScience/wiki/Board)
 
