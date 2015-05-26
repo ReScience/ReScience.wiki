@@ -24,7 +24,7 @@
    $ git push
    ```
 
-6. Issue a [pull request](https://help.github.com/articles/using-pull-requests/) (PR) to Re**Science** using the with the following text and add the "Review Request" label:
+6. Issue a [pull request](https://help.github.com/articles/using-pull-requests/) (PR) to Re**Science** with title "Review Request" and insert the followin text in the description:
 
   ```
   **AUTHOR**
