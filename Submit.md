@@ -12,7 +12,7 @@
    $ git clone https://github.com/YOUR-USERNAME/ReScience-submission
    ```
 
-4. Add your code & article (see [author guidelines](https://github.com/ReScience/ReScience/wiki/Author-Guidelines))
+4. Add your code & article (see [author guidelines](https://github.com/ReScience/ReScience/wiki/Author-Guidelines)) and commit your changes:
 
    ```
    $ git commit -a -m "Some comment"
