@@ -52,6 +52,8 @@ branch for each submission in your forked repository. The procedure is almost th
    $ git checkout -b BRANCH-NAME
    ```
 
+The branch name should author names separated with `-`.
+
 To push this branch on github
 
    ```
