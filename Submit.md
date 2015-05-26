@@ -1,4 +1,4 @@
-# How to submit a paper ?
+## How to submit an article ?
 
 1. Create a [github](https://github.com) account
 
@@ -41,3 +41,28 @@
 7. Assign the PR to an editor from the [editorial board](https://github.com/ReScience/ReScience/wiki/Board)
 
 8. Answer questions and requests made in the PR conversation page.
+
+
+## How to submit several articles ?
+
+If you intend to submit several articles, you'll need to create a dedicated
+branch for each submission in your forked repository. The procedure is almost the same as the one described above but as soon as you've cloned the repository on your desktop, you'll have to create a local branch to work on your submission
+
+   ```
+   $ git checkout -b BRANCH-NAME
+   ```
+
+To push this branch on github
+
+   ```
+   $ git push origin --set-upstream origin BRANCH-NAME
+   ```
+
+You can then issue a pull request from this branch on the github interface
+(just select the branch). If you want to submit another article, just create a
+new branch from the master branch:
+
+   ```
+   $ git checkout master
+   $ git checkout -b OTHER-BRANCH-NAME
+   ```
