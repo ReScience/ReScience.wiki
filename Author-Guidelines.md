@@ -45,6 +45,7 @@ The structure of a submission is:
 + README.md
 + article
 |  | article.md
+|  | article.bib
 |  | ...
 |  + ...
 + code
