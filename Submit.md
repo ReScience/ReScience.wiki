@@ -13,7 +13,7 @@
 4. Create a branch (the branch name should be author names separated with dashes)
 
    ```
-   $ git checkout -b BRANCH-NAME
+   $ git checkout -b AUTHOR1-AUTHOR2
    ```
 
 
@@ -26,7 +26,7 @@
 6. [Push this to github](https://help.github.com/articles/pushing-to-a-remote/)
 
    ```
-   $ git push origin --set-upstream origin BRANCH-NAME
+   $ git push origin --set-upstream origin AUTHOR1-AUTHOR2
    ```
 
 7. Issue a [pull request](https://help.github.com/articles/using-pull-requests/) (PR) to Re**Science** with title "Review Request" and insert the followin text in the description:
