@@ -23,20 +23,14 @@
    $ git commit -a -m "Some comment"
    ```
 
-6. Tell git where to push
 
-    ```
-   $ git --set-upstream origin AUTHOR1-AUTHOR2
-   ```
-
-
-7. [Push this to github](https://help.github.com/articles/pushing-to-a-remote/)
+6. [Push](https://help.github.com/articles/pushing-to-a-remote/) to github
 
    ```
-   $ git push
+   $ git push origin AUTHOR1-AUTHOR2
    ```
 
-8. Issue a [pull request](https://help.github.com/articles/using-pull-requests/) (PR) to Re**Science** with title "Review Request" and insert the followin text in the description:
+7. Issue a [pull request](https://help.github.com/articles/using-pull-requests/) (PR) to Re**Science** with title "Review Request" and insert the followin text in the description:
 
   ```
   **AUTHOR**
@@ -50,7 +44,6 @@
   I believed the original results have been faithfully reproduced as explained in the accompanying article.
   ```
 
-9. Assign the PR to an editor from the [editorial board](https://github.com/ReScience/ReScience/wiki/Board)
+8. Assign the PR to an editor from the [editorial board](https://github.com/ReScience/ReScience/wiki/Board)
 
-10. Answer questions and requests made in the PR conversation page.
-
+9. Answer questions and requests made in the PR conversation page.
