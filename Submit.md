@@ -10,7 +10,7 @@
    $ git clone https://github.com/YOUR-USERNAME/ReScience-submission
    ```
 
-4. Create a branch (the branch name should be author names separated with `-`. For example `author1-author2-author3`).
+4. Create a branch (the branch name should be author names separated with `-`)
 
    ```
    $ git checkout -b BRANCH-NAME
