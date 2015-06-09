@@ -9,25 +9,25 @@ The current procedure is:
    the @ alert syntax). If you think you cannot cope with a reasonable time, you have to re-assign
    the PR to some other editors after having agree with him or her.
 
-#. During the review, reviewers are free to interact with the authors in the PR to ask for
+1. During the review, reviewers are free to interact with the authors in the PR to ask for
    clarification or change in the code, notes or article.
 
-#. The main criterion for acceptation is the actual reproduction of the research with a clear
+1. The main criterion for acceptation is the actual reproduction of the research with a clear
    statement by the authors explaining why they think they have reproduced the paper
    (same figures, same graphics, same behavior, etc.). However, keep in mind that the clarity
    of the code is an important criterion. Uncommented or obfuscated code is as bad as no code
    at all. A code without the accompanying article is also a criterion for rejection since
    we're not human compilers (well not all of us at least).
 
-#. If both reviewers agree the paper can be accepted.
+1. If both reviewers agree the paper can be accepted.
 
-#. You have to **[import](https://import.github.com/)** the author repository into the ReScience
+1. You have to **[import](https://import.github.com/)** the author repository into the ReScience
    tree using the name "ReScience-Entry-AUTHORS-YEAR".
 
-#. You have to merge the submission branch into the master branch
+1. You have to merge the submission branch into the master branch
 
-#. You have to toggle the switch on Zenodo for this repository on https://zenodo.org/account/settings/github/
+1. You have to toggle the switch on Zenodo for this repository on https://zenodo.org/account/settings/github/
 
-#. You have to make a release with version number 1.0
+1. You have to make a release with version number 1.0
 
-#. You have to update the [[current issue|Current-Issue]] using the new Zenodo DOI.
+1. You have to update the [[current issue|Current-Issue]] using the new Zenodo DOI.
