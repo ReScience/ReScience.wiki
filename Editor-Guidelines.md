@@ -22,12 +22,10 @@ The current procedure is:
 1. If both reviewers agree the paper can be accepted.
 
 1. You have to **[import](https://import.github.com/)** the author repository into the ReScience
-   tree using the name "ReScience-Entry-AUTHORS-YEAR".
-
-1. You have to merge the submission branch into the master branch
+   tree using the name "ReScience-Entry-AUTHORS-YEAR" and manually merge the submission branch into
+   the master branch
 
 1. You have to toggle the switch on Zenodo for this repository on https://zenodo.org/account/settings/github/
-
-1. You have to make a release with version number 1.0
+   and make a release with version number 1.0 (this will provide you with a DOI for the repository).
 
 1. You have to update the [[current issue|Current-Issue]] using the new Zenodo DOI.
