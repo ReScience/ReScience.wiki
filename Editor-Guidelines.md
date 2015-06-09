@@ -26,9 +26,11 @@ The current procedure is:
 
 6. You have to **[import](https://import.github.com/)** the author repository into the ReScience tree using the name "ReScience-Entry-AUTHORS-YEAR".
 
-7. You have to toggle the switch on Zenodo for this repository on https://zenodo.org/account/settings/github/
+7. You have to merge the submission branch into the master branch
 
-8. You have to make a release with version number 1.0
+8. You have to toggle the switch on Zenodo for this repository on https://zenodo.org/account/settings/github/
 
-9. You have to update the [[current issue|Current-Issue]] using the new DOI.
+9. You have to make a release with version number 1.0
+
+10. You have to update the [[current issue|Current-Issue]] using the new Zenodo DOI.
 
