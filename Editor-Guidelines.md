@@ -22,6 +22,13 @@ The current procedure is:
    at all. A code without the accompanying article is also a criterion for rejection since
    we're not human compilers (well not all of us at least).
 
-5. If both reviewers agree the paper can be accepted, the editor can merge the PR into the main
-   ReScience repository (that corresponds to the current issue), close the milestone and update
-   the [[current issue|Current-Issue]].
+5. If both reviewers agree the paper can be accepted.
+
+6. You have to **[import](https://import.github.com/)** the author repository into the ReScience tree using the name "ReScience-Entry-AUTHORS-YEAR".
+
+7. You have to toggle the switch on Zenodo for this repository on https://zenodo.org/account/settings/github/
+
+8. You have to make a release with version number 1.0
+
+9. You have to update the [[current issue|Current-Issue]] using the new DOI.
+
