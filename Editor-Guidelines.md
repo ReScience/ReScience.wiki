@@ -23,7 +23,7 @@ The current procedure is:
 
 1. You have to **[import](https://import.github.com/)** the author repository into the ReScience
    tree using the name "ReScience-Entry-AUTHORS-YEAR" and manually merge the submission branch into
-   the master branch
+   the master branch. You can then close the PR without merging it.
 
 1. You have to toggle the switch on Zenodo for this repository on https://zenodo.org/account/settings/github/
    and make a release with version number 1.0 (this will provide you with a DOI for the repository).
