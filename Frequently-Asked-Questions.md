@@ -72,7 +72,7 @@ If your question is no answered below, you can join the Re**Science** [chat foru
 
 1. **Do ReScience has a DOI (Digital Object Identifier) ?**
    
-   Each published issue of Re**Science** will get a DOI thanks to the
+   Each published article in Re**Science** get a DOI thanks to the
    [Zenodo](https://zenodo.org/about) service.
 
 1. **What is the preferred format for the accompanying article ?**
