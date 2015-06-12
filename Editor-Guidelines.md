@@ -12,8 +12,8 @@ The current procedure is:
 1. During the review, reviewers are free to interact with the authors in the PR to ask for
    clarification or change in the code, notes or article.
 
-1. The main criterion for acceptation is the actual reproduction of the research with a clear
-   statement by the authors explaining why they think they have reproduced the paper
+1. The main criterion for acceptation is the actual replication of the research with a clear
+   statement by the authors explaining why they think they have replicated the paper
    (same figures, same graphics, same behavior, etc.). However, keep in mind that the clarity
    of the code is an important criterion. Uncommented or obfuscated code is as bad as no code
    at all. A code without the accompanying article is also a criterion for rejection since

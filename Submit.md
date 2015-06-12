@@ -37,11 +37,11 @@
 
   Dear @ReScience/editors,
 
-  I request a review for the reproduction of the following paper:
+  I request a review for the replication of the following paper:
 
   * References of the paper holding results you're replicating
 
-  I believed the original results have been faithfully reproduced as explained in the accompanying article.
+  I believed the original results have been faithfully replicated as explained in the accompanying article.
   ```
 
 8. Assign the PR to an editor from the [editorial board](https://github.com/ReScience/ReScience/wiki/Editorial-Board)
