@@ -10,5 +10,5 @@ The editorial board is made of people who are committed to the open source commu
 
 ### Associate Editors
 
-* [Tiziano Zito](https://github.com/otizonaizit)
+* [Tiziano Zito](https://github.com/otizonaizit)  
   Computational Neuroscience - Python - C - Fortran
