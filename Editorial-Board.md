@@ -9,3 +9,6 @@ The editorial board is made of people who are committed to the open source commu
   Computational Neuroscience - Computer Science - Python - C - C++
 
 ### Associate Editors
+
+* [Tiziano Zito](https://github.com/otizonaizit)
+  Computational Neuroscience - Python - C - Fortran
