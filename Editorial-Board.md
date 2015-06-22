@@ -15,5 +15,5 @@ The editorial board is made of people who are committed to the open source commu
 
 ### Reviewers
 
-* [Benoît Girard](https://github.com/benoid-girard)  
+* [Benoît Girard](https://github.com/benoit-girard)  
   Computational Neuroscience - Python - C
