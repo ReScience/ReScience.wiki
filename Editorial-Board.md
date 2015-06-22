@@ -12,3 +12,8 @@ The editorial board is made of people who are committed to the open source commu
 
 * [Tiziano Zito](https://github.com/otizonaizit)  
   Computational Neuroscience - Python - C - Fortran
+
+### Reviewers
+
+* [Benoît Girard](https://github.com/benoid-girard)  
+  Computational Neuroscience - Python - C
