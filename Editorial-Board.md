@@ -19,4 +19,4 @@ The editorial board is made of people who are committed to the open source commu
   Computational Neuroscience - Robotics - Python - C
 
 * [Mehdi Khamassi](https://github.com/MehdiKhamassi)  
-  Computational Neuroscience - Robotics - Python - C
+  Computational Neuroscience - Robotics - Python - C - C++
