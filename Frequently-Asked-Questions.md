@@ -78,5 +78,8 @@ If your question is no answered below, you can join the Re**Science** [chat foru
 1. **What is the preferred format for the accompanying article ?**
 
     We use **exclusively** the Markdown language because the article will later be
-    layouted using [pandoc](http://johnmacfarlane.net/pandoc/).
+    layouted using [pandoc](http://johnmacfarlane.net/pandoc/). We know this is a
+    constraint but this is the price to pay to offer a green-access journal.
+    Editors and reviewers are benevolent and we want to minimize their workload.
+
   
