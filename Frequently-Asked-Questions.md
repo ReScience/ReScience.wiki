@@ -10,12 +10,12 @@ If your question is no answered below, you can join the Re**Science** [chat foru
 
 1. **Can I submit the replication of my own research ?**
 
-   No, because you should have made some efforts in the first place to ensure your research
-   was actually replicable. But more importantly, we aim at the cross-fertilization of
-   research and trying to replicate the work of your peers might pave the way for a future
-   collaboration or gives rise to new ideas once you fully understand the research.
-   Note that this restriction also applies to the work of your closest collaborators
-   (supervisor, students, lab members, etc.)
+   No, because if you made some errors in the first implementation of your researches,
+   there are some chances you'll made the same errors in a replication. But more importantly,
+   we aim at the cross-fertilization of research and trying to replicate the work of your
+   peers might pave the way for a future collaboration or gives rise to new ideas once you
+   fully understand the research. Note that this restriction also applies to the work of
+   your closest collaborators (supervisor, students, lab members, etc.)
 
 1. **If my submission is rejected, can I resubmit it ?**
 
