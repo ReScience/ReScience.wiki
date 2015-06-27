@@ -20,11 +20,10 @@ If your question is no answered below, you can join the Re**Science** [chat foru
 1. **If my submission is rejected, can I resubmit it ?**
 
   Yes and no. It depends on the reason your submission was rejected. If the original research
-  you've replicated was already replicable in the first place, or if it has been already
-  replicated in Re**Science**,  it is unlikely we'll reconsider it, even if you think your
-  implementation is better. However, if your submission has ben rejected because reviewers
-  cannot make it run, you're encouraged to re-submit later, once all the problems that have
-  been identified have been solved.
+  you've replicated has been already replicated (in Re**Science** or elsewhere),  it is unlikely
+  we'll reconsider it, even if you think your implementation is better. However, if your
+  submission has ben rejected because reviewers cannot make it run, you're encouraged to
+  re-submit later, once all the problems that have been identified have been solved.
 
 1. **What if I do not manage to replicate a research result ?**
 
