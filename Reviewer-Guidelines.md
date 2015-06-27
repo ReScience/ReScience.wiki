@@ -4,7 +4,7 @@ A submission takes the form of a [Pull Request](https://help.github.com/articles
 
 You can have a look at what a PR looks like at https://github.com/ReScience/ReScience-submission/pull/3
 
-Note that each time an author update the manuscript or code to get reviewer's comment into account, you'll have to update your local copy using the `git pull`command.
+To look at a submission, you'll have to clone the author's repository onto your desktop environment and each time an author update the manuscript or code to get reviewer's comment into account, you'll have to update your local copy using the `git pull`command.
 
 
 #### What to review
