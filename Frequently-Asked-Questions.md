@@ -46,6 +46,7 @@ If your question is no answered below, you can join the Re**Science** [chat foru
 1. **Are there any publication fees ?**
 
    No. Re**Science** promotes open access and relies on the benevolent work of editors and reviewers.
+   And the free hosting by github.
 
 1. **I'm a student, can I submit ?**
 
