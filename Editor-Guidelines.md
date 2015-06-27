@@ -25,7 +25,21 @@ The current procedure is:
    tree using the name "ReScience-Entry-AUTHORS-YEAR" and manually merge the submission branch into
    the master branch. You can then close the PR without merging it.
 
-1. You have to toggle the switch on Zenodo for this repository on https://zenodo.org/account/settings/github/
+1. You will have to edit the `manuscript.md` file and update:
+    * Editor
+    * Reviewer 1
+    * Reviewer 2
+    * Submission date
+    * Accepted date
+    * Publication date
+    * Volume number
+    * Issue number
+
+   Note that volume number is increased every 10 issues, issue number is increased every 10 articles.
+   If you have a doubt, just ask an editor (Nicolas Rougier or Konrad Hinsen)
+
+
+1. You the have to toggle the switch on Zenodo for this repository on https://zenodo.org/account/settings/github/
    and make a release with version number 1.0 (this will provide you with a DOI for the repository).
 
 1. You have to update the [[current issue|Current-Issue]] using the new Zenodo DOI.
