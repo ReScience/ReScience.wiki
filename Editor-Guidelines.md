@@ -39,7 +39,7 @@ The current procedure is:
    If you're in a doubt, just ask chief editors (Nicolas Rougier or Konrad Hinsen).
 
 
-1. You the have to toggle the switch on Zenodo for this repository on https://zenodo.org/account/settings/github/
+1. You then have to toggle the switch on Zenodo for this repository on https://zenodo.org/account/settings/github/
    and make a release with version number 1.0 (this will provide you with a DOI for the repository).
 
 1. You have to update the [[current issue|Current-Issue]] using the new Zenodo DOI.
