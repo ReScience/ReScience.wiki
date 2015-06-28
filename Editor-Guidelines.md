@@ -36,7 +36,7 @@ The current procedure is:
     * Issue number
 
    Note that volume number is increased every 10 issues, issue number is increased every 10 articles.
-   If you have a doubt, just ask an editor (Nicolas Rougier or Konrad Hinsen)
+   If you're in a doubt, just ask chief editors (Nicolas Rougier or Konrad Hinsen).
 
 
 1. You the have to toggle the switch on Zenodo for this repository on https://zenodo.org/account/settings/github/
