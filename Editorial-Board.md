@@ -1,6 +1,6 @@
 The editorial board is made of people who are committed to the open source community and are both experienced developper and strongly familiar with the github ecosystem. Each editorial board member is specialised in a specific domain of Science and is proficient in several programming language and/or environment. However, we favor the Python language since it offers a powerful [scientific stack](http://www.scipy.org) that has been proved many times to be efficient in several domains of Science.
 
-### Editors in chief
+### Editors-in-Chief
 
 * [Konrad Hinsen](https://github.com/khinsen)  
   Molecular biophysics - Python - C - Racket - Clojure
