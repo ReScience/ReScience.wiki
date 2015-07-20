@@ -6,7 +6,7 @@ The editorial board is made of people who are committed to the open source commu
   Molecular biophysics - Python - C - Racket - Clojure
 
 * [Nicolas P. Rougier](https://github.com/rougier)  
-  Computational Neuroscience - Computer Science - Python - C - C++
+  Computational Neuroscience - Computer Science - Python - C - C++ - Matlab
 
 ### Associate Editors
 
