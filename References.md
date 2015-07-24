@@ -13,5 +13,5 @@ Here is a (very limited) list of publication on the problem of replicability in 
    Approaches for Reproducibility in Computational Neuroscience](http://link.springer.com/chapter/10.1007%2F978-1-4614-1424-7_4)  
   S.M. Crook, A.P. Davison, H.E. Plesser, 20 Years of Computational Neuroscience, 2013 (contact [Sharon Crook](http://math.la.asu.edu/~crook) to request a copy).
 
-* [Best Practices for Scientific Computing](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001745)
+* [Best Practices for Scientific Computing](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001745)  
 Greg Wilson , D. A. Aruliah, C. Titus Brown, Neil P. Chue Hong, Matt Davis, Richard T. Guy, Steven H. D. Haddock, Kathryn D. Huff, Ian M. Mitchell, Mark D. Plumbley, Ben Waugh, Ethan P. White, Paul Wilson, PLOS Biology, 2014.
