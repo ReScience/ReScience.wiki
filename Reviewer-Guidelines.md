@@ -1,5 +1,3 @@
----
-
 :information_source:  Reviewers unfamiliar with git should have a look at http://git-lectures.github.io
 
 ---
