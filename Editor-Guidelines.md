@@ -3,7 +3,7 @@ The goal of a scientific editor is to manage a submission from end to end, from 
 Depending on the specific domain, editor might request the article to follow some recommendation in the domain. For example, in computational neuroscience, it may be desirable models are formally described using the proposal of 
 [Nordlie et al, 2009](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000456)
 
-The current procedure is:
+###Current procedure
 
 1. Each time a pull request has been assigned to you, you have to acknowledge the PR (as a comment
    in the PR discussion). Depending on your decision, you can either **reject** and close the PR
