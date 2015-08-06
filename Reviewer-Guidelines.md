@@ -1,3 +1,9 @@
+---
+
+:information_source:  Reviewers unfamiliar with git should have a look at http://git-lectures.github.io
+
+---
+
 #### How to review
 
 A submission takes the form of a [Pull Request](https://help.github.com/articles/using-pull-requests/) which is a mechanism in github to request the integration of some code into a repository. We use this mechanism as the primary source for the review because it allows to precisely comment each source and to exchange with the author. If you're unfamiliar with github, do not hesitate to ask advices and informations to the editor in charge of editing the submission.
