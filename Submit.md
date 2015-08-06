@@ -13,7 +13,7 @@
 4. Create a branch (the branch name should be author names separated with dashes)
 
    ```
-   $ git checkout -b AUTHOR1-AUTHOR2
+   $ git checkout -b AUTHOR1-AUTHOR2-YEAR
    ```
 
 
@@ -27,7 +27,7 @@
 6. [Push](https://help.github.com/articles/pushing-to-a-remote/) to github
 
    ```
-   $ git push origin AUTHOR1-AUTHOR2
+   $ git push origin AUTHOR1-AUTHOR2-YEAR
    ```
 
 7. Issue a [pull request](https://help.github.com/articles/using-pull-requests/) (PR) to Re**Science** with title "Review Request" and insert the followin text in the description:
