@@ -34,6 +34,9 @@ The current procedure is:
     * Publication date
     * Volume number
     * Issue number
+    * Code repository URL
+    * Data repository URL (if any)
+    * Notebook URL (if any)
 
    Note that volume number is increased every 10 issues, issue number is increased every 10 articles.
    If you're in a doubt, just ask chief editors (Nicolas Rougier or Konrad Hinsen).
