@@ -12,6 +12,20 @@ Depending on the specific domain, editor might request the article to follow som
    the @ alert syntax). If you think you cannot cope with a reasonable time, you have to re-assign
    the PR to some other editors after having agree with him or her.
 
+1. You have to edit the initial PR text to add some information:
+   ```
+   **EDITOR**
+
+   * [ ] Editor acknowledgment
+   * [ ] Review 1 started
+   * [ ] Review 2 started
+   * [ ] Review 1 decision [accept/reject]
+   * [ ] Review 2 decision [accept/reject]
+   * [ ] Editor decision [accept/reject]
+   ```
+
+   You'll need to ask reviewers to add their github login after `review 1 started` or `review 2 started`.
+
 1. During the review, reviewers are free to interact with the authors in the PR to ask for
    clarification or change in the code, notes or article.
 
