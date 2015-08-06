@@ -9,7 +9,7 @@ To look at a submission, you'll have to clone the author's repository onto your 
 
 #### What to review
 
-The role of the reviewer is to ensure the propose submission is actually replicable. This means:
+The main criterion for acceptation is the actual replication of the research with a clear statement by the authors explaining why they think they have replicated the paper (same figures, same graphics, same behavior, etc.). However, keep in mind that the clarity of the code is an important criterion. Uncommented or obfuscated code is as bad as no code at all. A code without the accompanying article is also a criterion for rejection since we're not human compilers (well not all of us at least). The role of the reviewer is thus to ensure the proposed submission is actually replicable. This means:
 
 1. You should be able to run the proposed implementation on your computer
 2. You should obtain the same results as indicated in the accompanying paper
