@@ -1,5 +1,8 @@
 The goal of a scientific editor is to manage a submission from end to end, from the initial acknowledgment request to the final DOI handling. As an editor, your goal is really to help authors improve their submission in  order to meet the journal quality standards and to ensure anyone can re-use the published code.
 
+Depending on the specific domain, editor might request the article to follow some recommendation in the domain. For example, in computational neuroscience, it may be desirable models are formally described using the proposal of 
+[Nordlie et al, 2009](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000456)
+
 The current procedure is:
 
 1. Each time a pull request has been assigned to you, you have to acknowledge the PR (as a comment
