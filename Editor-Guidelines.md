@@ -25,6 +25,8 @@ Depending on the specific domain, editor might request the article to follow som
    ```
 
    You'll need to ask reviewers to add their github login after `review 1 started` or `review 2 started`.
+   For example `review 1 started (@rougier)`
+
 
 1. During the review, reviewers are free to interact with the authors in the PR to ask for
    clarification or change in the code, notes or article.
