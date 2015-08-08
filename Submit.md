@@ -41,7 +41,8 @@
 
   * References of the paper holding results you're replicating
 
-  I believed the original results have been faithfully replicated as explained in the accompanying article.
+  I believed the original results have been faithfully replicated
+  as explained in the accompanying [article](link to your pdf).
   ```
 
 8. Assign the PR to an editor from the [editorial board](https://github.com/ReScience/ReScience/wiki/Editorial-Board)
