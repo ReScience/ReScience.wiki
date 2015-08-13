@@ -41,8 +41,9 @@ Depending on the specific domain, editor might request the article to follow som
 1. If both reviewers agree the paper can be accepted.
 
 1. You have to **[import](https://import.github.com/)** the author repository into the ReScience
-   tree using the name "ReScience-Entry-AUTHORS-YEAR" and manually merge the submission branch into
-   the master branch. You can then close the PR without merging it.
+   archives (https://github.com/ReScience-Archives) using the name "ReScience-Entry-AUTHORS-YEAR"
+   and manually merge the submission branch into the master branch.  
+   You can then close the PR without merging it.
 
 1. You will have to edit the `manuscript.md` file and update:
     * Editor
