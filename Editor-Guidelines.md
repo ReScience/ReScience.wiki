@@ -45,7 +45,7 @@ Depending on the specific domain, editor might request the article to follow som
    and manually merge the submission branch into the master branch.  
    You can then close the PR without merging it.
 
-1. You will have to edit the `manuscript.md` file and update:
+1. You will have to edit the `article/article.md` file in the repository and update:
     * Editor
     * Reviewer 1
     * Reviewer 2
@@ -61,6 +61,7 @@ Depending on the specific domain, editor might request the article to follow som
    Note that volume number is increased every 10 issues, issue number is increased every 10 articles.
    If you're in a doubt, just ask chief editors (Nicolas Rougier or Konrad Hinsen).
 
+1. **Don't forget to regenerate the PDF using pandoc**
 
 1. You then have to toggle the switch on Zenodo for this repository on https://zenodo.org/account/settings/github/
    and make a release with version number 1.0 (this will provide you with a DOI for the repository).
