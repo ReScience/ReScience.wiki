@@ -6,5 +6,3 @@
 
   **Keywords**: Neuroscience, Basal Ganglia, Python
 
-  [![DOI](https://zenodo.org/badge/16969/ReScience-Archives/ReScience-Entry-Topalidou-Rougier-2015.svg)](https://zenodo.org/badge/latestdoi/16969/ReScience-Archives/ReScience-Entry-Topalidou-Rougier-2015)
-  
