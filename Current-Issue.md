@@ -4,6 +4,8 @@
 
   **A reference implementation of** *Interaction between cognitive and motor cortico-basal ganglia loops during decision making: a computational study*, M. Guthrie, A. Leblois, A. Garenne, and T. Boraud, Journal of Neurophysiology, 109, 2013.
 
-  **Keywords**: Neuroscience, Basal Ganglia, Python  
-  **Repository**: https://github.com/ReScience-Archives/ReScience-Entry-Topalidou-Rougier-2015  
+  **Keywords**: Neuroscience, Basal Ganglia, Python
+
+  **Repository**: https://github.com/ReScience-Archives/ReScience-Entry-Topalidou-Rougier-2015
+
   [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.27944.svg)](http://dx.doi.org/10.5281/zenodo.27944)
