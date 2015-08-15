@@ -20,3 +20,6 @@ The editorial board is made of people who are committed to the open source commu
 
 * [Mehdi Khamassi](https://github.com/MehdiKhamassi)  
   Computational Neuroscience - Robotics - Python - C/C++ - Matlab
+
+* [Cyrille Rossant](https://github.com/rossant)  
+  Neurophysiological data analysis - Python - C
