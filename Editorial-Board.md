@@ -23,3 +23,6 @@ The editorial board is made of people who are committed to the open source commu
 
 * [Cyrille Rossant](https://github.com/rossant)  
   Neurophysiological data analysis - Python - C
+
+* [Georgios Detorakis](https://github.com/gdetor)  
+  Computational/Mathematical Neuroscience - Signal Processing - Python - C - Matlab/Octave - Fortran
