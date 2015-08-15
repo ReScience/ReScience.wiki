@@ -63,6 +63,6 @@ Depending on the specific domain, editor might request the article to follow som
 
 1. **Don't forget to regenerate the PDF using pandoc**
 
-1. You then have to make a release with version number 1.0 and upload the zip file onto Zenodo at https://zenodo.org/deposit/?c=rescience
+1. You then have to make a release with version number 1.0 and upload the zip file onto [Zenodo](https://zenodo.org/deposit/?c=rescience) and fill any relevant fields.
 
 1. You have to update the [[current issue|Current-Issue]] using the new Zenodo DOI.
