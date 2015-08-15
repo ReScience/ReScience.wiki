@@ -1,4 +1,4 @@
-You can follow us on twitter: **@ReScienceEds**
+You can follow us on twitter: **@ReScienceEds**  
 You can ask question on gitter: https://gitter.im/ReScience/ReScience
 
 If you plan to spread the word around (conferences, universities, labs), here are some material:
