@@ -48,3 +48,5 @@
 8. Assign the PR to an editor from the [editorial board](https://github.com/ReScience/ReScience/wiki/Editorial-Board)
 
 9. Answer questions and requests made in the PR conversation page.
+
+You can have a look at an example submission at https://github.com/ReScience/ReScience-submission/pull/3
