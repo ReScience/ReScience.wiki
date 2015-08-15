@@ -41,9 +41,9 @@ Depending on the specific domain, editor might request the article to follow som
 1. If both reviewers agree the paper can be accepted.
 
 1. You have to **[import](https://import.github.com/)** the author repository into the ReScience
-   archives (https://github.com/ReScience-Archives) using the name "ReScience-Entry-AUTHORS-YEAR"
+   archives (https://github.com/ReScience-Archives) using the name "AUTHORS-YEAR"
    and manually merge the submission branch into the master branch.  
-   You can then close the PR without merging it.
+   You can then lock and close the PR without merging it.
 
 1. You will have to edit the `article/article.md` file in the repository and update:
     * Editor
@@ -63,7 +63,6 @@ Depending on the specific domain, editor might request the article to follow som
 
 1. **Don't forget to regenerate the PDF using pandoc**
 
-1. You then have to toggle the switch on Zenodo for this repository on https://zenodo.org/account/settings/github/
-   and make a release with version number 1.0 (this will provide you with a DOI for the repository).
+1. You then have to make a release with version number 1.0 and upload the zip file onto Zenodo at https://zenodo.org/deposit/?c=rescience
 
 1. You have to update the [[current issue|Current-Issue]] using the new Zenodo DOI.
