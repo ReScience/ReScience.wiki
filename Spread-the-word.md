@@ -1,3 +1,5 @@
+You can follow us on twitter: @ReScienceEds
+
 If you plan to spread the word around (conferences, universities, labs), here are some material:
 
 * [ReScience-banner.png](_static/ReScience-banner.png)
