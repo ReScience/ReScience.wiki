@@ -33,6 +33,8 @@ You can have a look at an example submission at https://github.com/ReScience/ReS
 1. During the review, reviewers are free to interact with the authors in the PR to ask for
    clarification or change in the code, notes or article.
 
+1. Don't forget to update PR labels according to the status of submission
+
 1. The main criterion for acceptation is the actual replication of the research with a clear
    statement by the authors explaining why they think they have replicated the paper
    (same figures, same graphics, same behavior, etc.). However, keep in mind that the clarity
