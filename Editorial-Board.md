@@ -10,15 +10,15 @@ The editorial board is made of people who are committed to the open source commu
 
 ### Associate Editors
 
-* [Tiziano Zito](https://github.com/otizonaizit)  
+* [Tiziano Zito](https://github.com/otizonaizit) :star:  
   Computational Neuroscience - Python - C - Fortran
 
 ### Reviewers
 
-* [Benoît Girard](https://github.com/benoit-girard)  
+* [Benoît Girard](https://github.com/benoit-girard) :star:   
   Computational Neuroscience - Robotics - Python - C
 
-* [Mehdi Khamassi](https://github.com/MehdiKhamassi)  
+* [Mehdi Khamassi](https://github.com/MehdiKhamassi) :star:  
   Computational Neuroscience - Robotics - Python - C/C++ - Matlab
 
 * [Cyrille Rossant](https://github.com/rossant)  
