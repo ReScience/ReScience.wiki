@@ -18,11 +18,11 @@ The editorial board is made of people who are committed to the open source commu
 
 * [Benoît Girard](https://github.com/benoit-girard)  
   Computational Neuroscience - Robotics - Python - C  
-  :star:
+  [:star:](https://github.com/ReScience/ReScience-submission/pull/3)
 
 * [Mehdi Khamassi](https://github.com/MehdiKhamassi)  
   Computational Neuroscience - Robotics - Python - C/C++ - Matlab  
-  :star:
+  [:star:](https://github.com/ReScience/ReScience-submission/pull/3)
 
 * [Cyrille Rossant](https://github.com/rossant)  
   Neurophysiological data analysis - Python - C
