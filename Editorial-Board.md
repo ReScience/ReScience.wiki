@@ -12,7 +12,7 @@ The editorial board is made of people who are committed to the open source commu
 
 * [Tiziano Zito](https://github.com/otizonaizit)  
   Computational Neuroscience - Python - C - Fortran  
-  :star:
+  [:star:](https://github.com/ReScience/ReScience-submission/pull/3)
 
 ### Reviewers
 
