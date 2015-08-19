@@ -2,7 +2,7 @@
 
 1. Create a [github](https://github.com) account
 
-2. [Fork](https://help.github.com/articles/fork-a-repo/) the [ReScience submission](https://github.com/ReScience/ReScience-submission) repository
+2. [Fork](https://github.com/ReScience/ReScience-submission/fork) the [ReScience submission](https://github.com/ReScience/ReScience-submission) repository
 
 3. Clone this new repository into your desktop environment
 
