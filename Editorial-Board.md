@@ -17,11 +17,11 @@ The editorial board is made of people who are committed to the open source commu
 ### Reviewers
 
 * [Benoît Girard](https://github.com/benoit-girard)  
-  Computational Neuroscience - Robotics - Python - C
+  Computational Neuroscience - Robotics - Python - C  
   :star:
 
 * [Mehdi Khamassi](https://github.com/MehdiKhamassi)  
-  Computational Neuroscience - Robotics - Python - C/C++ - Matlab
+  Computational Neuroscience - Robotics - Python - C/C++ - Matlab  
   :star:
 
 * [Cyrille Rossant](https://github.com/rossant)  
