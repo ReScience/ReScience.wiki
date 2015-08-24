@@ -1,0 +1,1 @@
+![](https://github.com/ReScience/ReScience/wiki/_static/ReScience-banner.png)
