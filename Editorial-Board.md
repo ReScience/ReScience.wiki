@@ -14,6 +14,9 @@ The editorial board is made of people who are committed to the open source commu
   Computational Neuroscience - Python - C - Fortran  
   [:star:](https://github.com/ReScience/ReScience-submission/pull/3)  
 
+* [Pierre de Buyl](https://github.com/pdebuyl)  
+  Computational Physics - Python - C - Fortran  
+
 ### Reviewers
 
 * [Benoît Girard](https://github.com/benoit-girard)  
