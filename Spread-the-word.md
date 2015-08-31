@@ -1,7 +1,7 @@
 You can follow us on twitter: **@ReScienceEds**  
 You can ask your questions on gitter: https://gitter.im/ReScience/ReScience
 
-If you plan to spread the word around (conferences, universities, labs), here are some material:
+If you plan to spread the word around (conferences, universities, labs), here are some material (also available from https://github.com/ReScience/ReScience-material):
 
 * [ReScience-banner.png](_static/ReScience-banner.png)
 * [ReScience-banner.pdf](_static/ReScience-banner.pdf)
