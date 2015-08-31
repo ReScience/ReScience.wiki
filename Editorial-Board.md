@@ -34,3 +34,6 @@ The editorial board will grow with time. If you're interested in becoming a revi
 
 * [Georgios Detorakis](https://github.com/gdetor)  
   Computational Neuroscience - Signal Processing - Python - C - Matlab - Fortran
+
+* [Dirk Eddelbuettel](https://github.com/eddelbuettel)  
+  Econometrics - Statistics - Data Science - R - C++
