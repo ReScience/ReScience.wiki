@@ -1,4 +1,4 @@
-If your question is no answered below, you can join the Re**Science** [chat forum](https://gitter.im/ReScience/ReScience?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge) and ask your question.
+If your question is no answered below, please [create an issue](https://github.com/ReScience/ReScience/issues) here on GitHub and ask it there.
 
 ---
 
