@@ -19,6 +19,9 @@ The editorial board will grow with time. If you're interested in becoming a revi
 * [Pierre de Buyl](https://github.com/pdebuyl)  
   Computational Physics - Python - C - Fortran  
 
+* [Emmanuelle Gouillard](https://github.com/emmanuelle)  
+  Physics - Image processing - Python
+
 ### Reviewers
 
 * [Benoît Girard](https://github.com/benoit-girard)  
