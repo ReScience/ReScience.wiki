@@ -2,7 +2,7 @@ The editorial board is made of people who are committed to the open source commu
 
 The editorial board will grow with time. If you're interested in becoming a reviewer, just contact us.
 
-See also [Communication](https://github.com/ReScience/ReScience/wiki/Communication) page for contacting us.
+See also the [Communication](https://github.com/ReScience/ReScience/wiki/Communication) page for contacting us.
 
 
 ### Editors-in-Chief
