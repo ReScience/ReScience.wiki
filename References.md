@@ -17,5 +17,5 @@ Greg Wilson , D. A. Aruliah, C. Titus Brown, Neil P. Chue Hong, Matt Davis, Rich
 
 #### See also
 
-* Push journal at http://push.cwcon.org
+* Push journal - Research & applied theory in writing with sources at http://push.cwcon.org
 * IPOL Journal - Image Processing On Line at http://www.ipol.im
