@@ -24,6 +24,9 @@ You can also contact us on twitter: @ReScienceEds
 * [Emmanuelle Gouillard](https://github.com/emmanuelle)  
   Physics - Image processing - Python
 
+* [C. Titus Brown](http://genomecenter.ucdavis.edu/people/faculty/name/c-titus-brown/)
+  Bioinformatics - Python
+
 ### Reviewers
 
 * [Benoît Girard](https://github.com/benoit-girard)  
