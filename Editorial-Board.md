@@ -21,10 +21,10 @@ You can also contact us on twitter: @ReScienceEds
 * [Pierre de Buyl](https://github.com/pdebuyl)  
   Computational Physics - Python - C - Fortran  
 
-* [Emmanuelle Gouillard](https://github.com/emmanuelle)  
+* [Emmanuelle Gouillart](https://github.com/emmanuelle)  
   Physics - Image processing - Python
 
-* [C. Titus Brown](http://genomecenter.ucdavis.edu/people/faculty/name/c-titus-brown/)   
+* [C. Titus Brown](https://github.com/ctb)   
   Bioinformatics - Python
 
 ### Reviewers
