@@ -48,3 +48,6 @@ You can also contact us on twitter: @ReScienceEds
 
 * [Federico Vaggi](https://github.com/FedericoV)  
   Systems Biology - Python - Matlab - C
+
+* [Ozan Çağlayan](https://github.com/ozancaglayan)  
+  Signal Processing - Neural Networks - Python - C/C++ - R
