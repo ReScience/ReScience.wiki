@@ -45,3 +45,6 @@ You can also contact us on twitter: @ReScienceEds
 
 * [Dirk Eddelbuettel](https://github.com/eddelbuettel)  
   Econometrics - Statistics - Data Science - R - C++
+
+* [Federico Vaggi](https://github.com/FedericoV)  
+  Systems Biology - Python - Matlab - C
