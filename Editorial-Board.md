@@ -52,5 +52,8 @@ You can also contact us on twitter: @ReScienceEds
 * [Ozan Çağlayan](https://github.com/ozancaglayan)  
   Signal Processing - Neural Networks - Python - C/C++ - R
 
+* [Jan Hermann](https://github.com/azag0)  
+  Computational Chemistry - Material Physics - Fortran - Python
+
 * [Gökcen Eraslan](https://github.com/gokceneraslan)  
   Computational Biology - Python - C - R
