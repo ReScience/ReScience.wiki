@@ -57,3 +57,6 @@ You can also contact us on twitter: @ReScienceEds
 
 * [Gökcen Eraslan](https://github.com/gokceneraslan)  
   Computational Biology - Python - C - R
+
+* [Andrew Davidson](https://github.com/apdavison)  
+  Computational Neuroscience - Python
