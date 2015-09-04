@@ -27,6 +27,9 @@ You can also contact us on twitter: @ReScienceEds
 * [C. Titus Brown](https://github.com/ctb)   
   Bioinformatics - Python
 
+* [Thomas Arildsen](https://github.com/ThomasA)  
+  Signal Processing - Python - Matlab
+
 ### Reviewers
 
 * [Benoît Girard](https://github.com/benoit-girard)  
