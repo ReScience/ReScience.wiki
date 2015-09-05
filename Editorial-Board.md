@@ -64,5 +64,5 @@ You can also contact us on twitter: @ReScienceEds
 * [Andrew Davidson](https://github.com/apdavison)  
   Computational Neuroscience - Python
 
-* [Yoav Ram](https://github.com/yoavram)
+* [Yoav Ram](https://github.com/yoavram)  
   Evolutionary Biology - Population Genetics - Python - R
