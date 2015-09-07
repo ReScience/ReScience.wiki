@@ -1,4 +1,4 @@
-**Journal now lives at** rescience.github.io !!!
+**Journal now lives at** [rescience.github.io](http://rescience.github.io) !!!
 
 ![](wiki/_static/ReScience-banner.png)
 
