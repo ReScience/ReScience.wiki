@@ -1,3 +1,9 @@
+---
+
+**Journal now lives at** [rescience.github.io](http://rescience.github.io) !!!
+
+---
+
 ### How to submit an article ?
 
 1. Create a [github](https://github.com) account
