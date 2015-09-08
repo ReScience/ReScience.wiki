@@ -1,3 +1,9 @@
+---
+
+**Journal now lives at** [rescience.github.io](http://rescience.github.io) !!!
+
+---
+
 If your question is no answered below, please [create an issue](https://github.com/ReScience/ReScience/issues) here on GitHub and ask it there.
 
 ---
