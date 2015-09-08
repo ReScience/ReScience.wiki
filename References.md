@@ -1,3 +1,9 @@
+---
+
+**Journal now lives at** [rescience.github.io](http://rescience.github.io) !!!
+
+---
+
 Here is a (very limited) list of publication on the problem of replicability in computational science that motivated the creation of Re**Science**:
 
 * [Writing Software Specifications](https://www.researchgate.net/profile/Konrad_Hinsen/publication/275412727_Writing_Software_Specifications/links/553e4eb50cf20184050e2062.pdf?origin=publication_detail)  
