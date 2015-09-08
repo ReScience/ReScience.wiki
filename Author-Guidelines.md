@@ -1,3 +1,9 @@
+---
+
+**Journal now lives at** [rescience.github.io](http://rescience.github.io) !!!
+
+---
+
 [About Re**Science**]               (#about-rescience)  
 [Open Access]                       (#open-access)  
 [Criteria for Publication]          (#criteria-for-publication)  
@@ -68,4 +74,3 @@ The structure of a submission is:
 * A `code` directory that contains the **commented** code for the replication.
 * A `data` directory that contains any data necessary to run the code.
 * A `notebook` directory that may contain notebooks if relevant.
-
