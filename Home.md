@@ -1,4 +1,8 @@
+---
+
 **Journal now lives at** [rescience.github.io](http://rescience.github.io) !!!
+
+---
 
 #### Reproducible Science is good. Replicated Science is better.
 
