@@ -1,3 +1,9 @@
+---
+
+**Journal now lives at** [rescience.github.io](http://rescience.github.io) !!!
+
+---
+
 If you plan to spread the word around (conferences, universities, labs), here are some material (also available from https://github.com/ReScience/ReScience-material):
 
 * [ReScience-banner.png](_static/ReScience-banner.png)
