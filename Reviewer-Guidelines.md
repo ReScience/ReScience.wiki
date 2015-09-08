@@ -1,3 +1,9 @@
+---
+
+**Journal now lives at** [rescience.github.io](http://rescience.github.io) !!!
+
+---
+
 :information_source:  Reviewers unfamiliar with git should first have a look at http://git-lectures.github.io
 
 ---
